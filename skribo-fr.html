@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Skribo : transcription audio et vidéo IA à la demande dès 0,01 $/min SANS abonnement mensuel. Suivi Karaoké mot à mot, identification auto Nom & Rôle, chapitres 30 min et export Word. 5 min gratuites.">
+    <meta name="keywords"
+        content="Skribo, transcription IA sans abonnement, transcrire audio en texte, paiement à l'usage transcription, procès-verbal réunion IA, compte rendu automatique, suivi karaoké mot à mot, diarisation locuteurs, export Word docx, application Android transcription">
+    <meta name="author" content="Jajoflo Studio">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://jajoflo.github.io/skribo-fr.html">
+    <link rel="alternate" hreflang="en" href="https://jajoflo.github.io/skribo-en.html">
+    <link rel="alternate" hreflang="fr" href="https://jajoflo.github.io/skribo-fr.html">
+    <link rel="alternate" hreflang="x-default" href="https://jajoflo.github.io/skribo-en.html">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://jajoflo.github.io/skribo-fr.html">
+    <meta property="og:title" content="Skribo – Transcription Audio IA à la Demande & PV de Réunion (0,01 $/min, Sans Abonnement)">
+    <meta property="og:description"
+        content="Transformez réunions, cours et entrevues en transcriptions précises et résumés IA dès 0,01 $/min. Crédits sans expiration. Suivi Karaoké, noms/rôles auto, chapitres 30 min. 5 min gratuites.">
+    <meta property="og:image" content="https://jajoflo.github.io/skribo-logo.png">
+    <meta property="og:locale" content="fr_CA">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:site_name" content="Jajoflo Studio">
+    <meta property="article:modified_time" content="2026-12-04">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://jajoflo.github.io/skribo-fr.html">
+    <meta name="twitter:title" content="Skribo – Transcription IA au Paiement à l'Usage (0,01 $/min, Sans Abonnement)">
+    <meta name="twitter:description"
+        content="Audio et vidéo en texte sur Web & Android. Suivi Karaoké au mot près, identification auto Nom & Rôle, chapitres auto 30 min et exports Word/Markdown/SRT. 5 minutes gratuites.">
+    <meta name="twitter:image" content="https://jajoflo.github.io/skribo-logo.png">
+
+    <!-- Android App Links -->
+    <meta property="al:android:url" content="https://play.google.com/store/apps/details?id=com.skribo.app">
+    <meta property="al:android:app_name" content="Skribo">
+    <meta property="al:android:package" content="com.skribo.app">
+
+    <title>Skribo – Transcription IA à la Demande &amp; Procès-Verbaux (0,01 $/min, Sans Abonnement)</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="clearsight.css">
+    <link rel="stylesheet" href="skribo.css">
+
+    <!-- Structured Data: SoftwareApplication -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Skribo",
+      "alternateName": "Skribo : Transcrire Audio IA",
+      "operatingSystem": "Web, Android 8.0+",
+      "applicationCategory": "ProductivityApplication",
+      "softwareVersion": "1.44",
+      "datePublished": "2026-03-01",
+      "dateModified": "2026-12-04",
+      "inLanguage": ["fr", "en", "es", "de", "it", "nl", "sv", "ja", "zh"],
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": "0",
+        "highPrice": "9.99",
+        "priceCurrency": "USD",
+        "offerCount": "4",
+        "description": "5 minutes gratuites à l'inscription sans carte bancaire, puis packs au paiement à l'usage (0,99 $ pour 45 min, 4,99 $ pour 300 min, 9,99 $ pour 1 000 min = 0,01 $/min) sans expiration et sans abonnement mensuel."
+      },
+      "description": "Plateforme de transcription audio et vidéo IA à la demande sur Web et Android : suivi audio Karaoké mot à mot, identification automatique du Nom et du Rôle des intervenants selon le contexte, découpage automatique en chapitres de 30 minutes, résumés exécutifs IA et export Word (.docx), Markdown (.md), HTML et SRT/VTT.",
+      "featureList": [
+        "Tarification à la demande (Pay-As-You-Go) dès 0,01 $/min sans abonnement mensuel et avec crédits sans expiration",
+        "Suivi audio Karaoké mot à mot en temps réel synchronisé à la milliseconde près (activable/désactivable dans les Paramètres)",
+        "Lecture instantanée au clic sur n'importe quel mot ou phrase (vitesse 0.5x à 4.0x)",
+        "Diarisation des locuteurs avec identification automatique du vrai Nom et du Rôle lors du résumé IA",
+        "Découpage automatique par chapitres de 30 minutes sur silences naturels (1/4, 2/4, 3/4, 4/4) pour les longs audios",
+        "Résumés exécutifs IA, points clés horodatés cliquables et extraction automatique des actions à suivre",
+        "Plus de 85 langues avec détection automatique et gestion des échanges bilingues",
+        "Export en un clic vers Microsoft Word (.docx), Markdown (.md), HTML et sous-titres (.srt / .vtt)"
+      ],
+      "image": "https://jajoflo.github.io/skribo-logo.png",
+      "url": "https://skribo.xyz",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.skribo.app",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.skribo.app",
+      "author": {
+        "@type": "Organization",
+        "name": "Jajoflo Studio",
+        "url": "https://jajoflo.github.io/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Jajoflo Studio",
+        "url": "https://jajoflo.github.io/"
+      }
+    }
+    </script>
+
+    <!-- Structured Data: BreadcrumbList -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Jajoflo Studio",
+          "item": "https://jajoflo.github.io/fr.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Skribo",
+          "item": "https://jajoflo.github.io/skribo-fr.html"
+        }
+      ]
+    }
+    </script>
+
+    <!-- Structured Data: FAQPage -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Combien coûte Skribo par rapport aux applications de transcription par abonnement ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Skribo fonctionne 100 % au paiement à l'usage (Pay-As-You-Go) sans aucun abonnement mensuel. Vous recevez 5 minutes gratuites à l'inscription sans carte bancaire. Les packs coûtent 0,99 $ pour 45 min, 4,99 $ pour 300 min (5 h) ou 9,99 $ pour 1 000 min (16,7 h — soit 0,01 $/min), et vos crédits n'expirent jamais. Un conseil se réunissant 90 minutes par mois paie environ 10,98 $/an sur Skribo au lieu de 240 $ à 360 $/an avec un abonnement mensuel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment Skribo identifie-t-il automatiquement le nom et le rôle des intervenants ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La diarisation acoustique sépare d'abord chaque voix en tours de parole distincts. Puis, lors de la génération du résumé IA, Skribo analyse le contexte de la réunion (tour de table, présentations, prénoms ou fonctions prononcés) pour remplacer automatiquement les étiquettes génériques par les vrais Noms et Rôles (ex. Marie (Présidente), Thomas (Trésorier)). Vous pouvez aussi renommer un locuteur globalement en un clic."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Skribo peut-il transcrire une assemblée générale ou un cours de 2 à 3 heures ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Tout enregistrement dépassant 30 minutes est automatiquement découpé sur des pauses naturelles en chapitres numérotés de 30 minutes — (1/4), (2/4), (3/4), (4/4) — chacun doté de son lecteur synchronisé, de sa transcription Karaoké, de ses intervenants et de son résumé IA."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qu'est-ce que le suivi audio Karaoké et peut-on le désactiver ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Chaque mot de la transcription est horodaté à la milliseconde près et s'illumine en temps réel pendant la lecture audio. Un clic sur n'importe quel mot ou phrase lance instantanément l'audio à cet instant précis. Le mode Karaoké s'active ou se désactive librement dans les Paramètres."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quels formats audio, langues et formats d'export sont pris en charge ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Vous pouvez enregistrer en direct sur le Web ou sur Android, ou importer vos fichiers MP3, M4A, WAV, MP4, MOV, WebM, FLAC, OGG et AAC dans plus de 85 langues avec détection automatique. Exportez vos transcriptions et résumés en Microsoft Word (.docx), Markdown (.md pour Notion/Obsidian), HTML et sous-titres SRT/VTT."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Mes crédits et transcriptions sont-ils synchronisés entre le Web et Android ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Connectez-vous avec le même compte sur skribo.xyz et dans l'application Android Skribo sur Google Play : votre solde de minutes sans expiration, vos enregistrements, vos transcriptions et vos résumés IA restent synchronisés, chiffrés et supprimables définitivement en un clic."
+          }
+        }
+      ]
+    }
+    </script>
+</head>
+
+<body class="skribo-page">
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="fr.html" class="logo">Jajoflo Studio</a>
+            <ul class="nav-links">
+                <li><a href="fr.html#apps">Nos Apps</a></li>
+                <li><a href="#features">Fonctionnalités</a></li>
+                <li><a href="#pricing">Tarifs (0,01 $/min)</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="skribo-en.html">English</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-skribo">
+        <div class="container hero-skribo-grid">
+            <div>
+                <span class="skribo-eyebrow">⚡ Web &amp; Android • IA à la demande • v1.44</span>
+                <h1>Transcription Audio IA &amp; Procès-Verbaux — Sans Abonnement Mensuel</h1>
+                <p class="lead">
+                    Transformez vos réunions de conseil, cours universitaires de 90 minutes et entrevues en transcriptions précises et résumés IA dès <strong>0,01 $/min</strong>. Vos crédits n'expirent jamais.
+                </p>
+
+                <div class="skribo-pills">
+                    <span class="skribo-pill">🎤 Suivi Karaoké mot à mot en direct</span>
+                    <span class="skribo-pill">👥 Identification auto Nom &amp; Rôle</span>
+                    <span class="skribo-pill">✂️ Chapitres auto 30 min (longs audios)</span>
+                </div>
+
+                <div class="hero-cta-row">
+                    <a href="https://skribo.xyz" target="_blank" rel="noopener" class="btn-skribo">
+                        Essayer Skribo Web (5 min gratuites) &rarr;
+                    </a>
+                    <a href="https://play.google.com/store/apps/details?id=com.skribo.app" target="_blank" rel="noopener" class="btn-skribo-outline">
+                        Télécharger sur Google Play
+                    </a>
+                </div>
+                <p class="hero-subnote">
+                    5 minutes offertes à l'inscription • Sans carte bancaire • Synchronisé Web &amp; Android • 85+ langues.
+                </p>
+            </div>
+
+            <!-- Product Preview Card -->
+            <div class="skribo-preview-card" aria-label="Aperçu de l'éditeur Karaoké et identification des intervenants Skribo">
+                <div class="preview-header">
+                    <div class="preview-brand">
+                        <img src="skribo-logo.png" alt="Icône officielle de l'application de transcription IA Skribo">
+                        <div>
+                            <strong>Conseil d'administration — Budget</strong>
+                            <span>Synchronisé Web &amp; Android • 01:42:18</span>
+                        </div>
+                    </div>
+                    <span class="preview-chapter-badge">Découpage auto (1/4)</span>
+                </div>
+
+                <div class="preview-speaker-block">
+                    <div class="preview-speaker-meta">
+                        <span class="speaker-tag">👥 Marie (Présidente)</span>
+                        <span class="speaker-time">04:12.40</span>
+                    </div>
+                    <p>Je propose d'approuver le <span class="karaoke-active">budget</span> révisé de 18 500 $ pour la réfection de la toiture en 2026.</p>
+                </div>
+
+                <div class="preview-speaker-block">
+                    <div class="preview-speaker-meta">
+                        <span class="speaker-tag role-alt">👥 Thomas (Trésorier)</span>
+                        <span class="speaker-time">04:19.05</span>
+                    </div>
+                    <p>J'appuie la proposition. Tous en faveur ? La résolution est adoptée à l'unanimité.</p>
+                </div>
+
+                <div class="preview-summary-strip">
+                    <strong>🧠 Résumé IA &amp; Décision :</strong> Budget toiture (18 500 $) adopté à l'unanimité [04:12]. Export prêt : <strong>.DOCX · .MD · .HTML · .SRT</strong>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- GEO Summary / TL;DR -->
+    <section class="section-padding" style="padding-top: 40px; padding-bottom: 40px;">
+        <div class="container">
+            <div class="tldr-box">
+                <h2>En bref : qu'est-ce que Skribo ?</h2>
+                <p>
+                    <dfn>Skribo</dfn> est une plateforme de transcription audio et vidéo IA à la demande pour le <strong>Web (skribo.xyz)</strong> et <strong>Android</strong> créée par <strong>Jajoflo Studio</strong>. Autrement dit, plutôt que d'imposer un abonnement mensuel de 20 $ à 30 $/mois, Skribo permet de transcrire réunions, cours universitaires et entrevues dans <strong>plus de 85 langues</strong> à partir de <strong>0,01 $ par minute</strong> avec des crédits sans expiration — incluant le <strong>suivi Karaoké mot à mot à la milliseconde</strong>, l'<strong>identification automatique du Nom et du Rôle des intervenants</strong>, le <strong>découpage automatique par chapitres de 30 minutes</strong>, des résumés exécutifs IA et l'export en un clic vers Microsoft Word (`.docx`), Markdown (`.md`), HTML et sous-titres SRT/VTT.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Personas / Outcomes -->
+    <section id="workflows" class="section-padding bg-darker">
+        <div class="container">
+            <h2 class="section-title">Conçu pour vos vrais cas d'usage</h2>
+            <p class="section-lead">
+                Que vous rédigiez un procès-verbal une fois par mois ou que vous transcriviez des cours et entretiens toute la session, Skribo s'adapte à votre rythme et à votre budget.
+            </p>
+            <div class="personas-grid">
+                <div class="persona-card">
+                    <div>
+                        <span class="persona-tag">Gouvernance &amp; PV</span>
+                        <h3>📋 Secrétaires de CA &amp; Copropriétés</h3>
+                        <p>Enregistrez vos conseils d'administration, syndics et assemblées générales (AG / AGA). Vérifiez chaque motion à la milliseconde près et exportez un PV propre en Word (`.docx`).</p>
+                    </div>
+                    <a href="https://skribo.xyz/for-board-meetings" target="_blank" rel="noopener" class="persona-link">Voir le flux Procès-Verbaux &rarr;</a>
+                </div>
+                <div class="persona-card">
+                    <div>
+                        <span class="persona-tag">Études &amp; Recherche</span>
+                        <h3>🎓 Étudiants &amp; Chercheurs</h3>
+                        <p>Écoutez activement vos cours de 90 minutes au lieu de taper frénétiquement. Transformez cours et entretiens de mémoire/thèse en fiches consultables prêtes pour Obsidian ou Notion (`.md`).</p>
+                    </div>
+                    <a href="https://skribo.xyz/for-students" target="_blank" rel="noopener" class="persona-link">Voir le flux Étudiants &rarr;</a>
+                </div>
+                <div class="persona-card">
+                    <div>
+                        <span class="persona-tag">Associations &amp; Clubs</span>
+                        <h3>🤝 OBNL &amp; Clubs Sportifs</h3>
+                        <p>Faites gagner des heures à vos bénévoles sans grever la trésorerie de l'association. Un seul pack à 9,99 $ couvre une année entière de réunions mensuelles.</p>
+                    </div>
+                    <a href="https://skribo.xyz/for-minute-takers" target="_blank" rel="noopener" class="persona-link">Voir le flux Associations &rarr;</a>
+                </div>
+                <div class="persona-card">
+                    <div>
+                        <span class="persona-tag">Médias &amp; Conseil</span>
+                        <h3>🎙️ Journalistes &amp; Podcasteurs</h3>
+                        <p>Vérifiez chaque citation instantanément en cliquant sur n'importe quel mot dans l'éditeur Karaoké et exportez vos sous-titres `.srt` / `.vtt` en quelques secondes.</p>
+                    </div>
+                    <a href="https://skribo.xyz/blog/fr/how-to-transcribe-audio-to-text-free/" target="_blank" rel="noopener" class="persona-link">Lire le guide complet de transcription &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Standout Features -->
+    <section id="features" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">Qualité professionnelle incluse à chaque minute</h2>
+            <div class="features-grid">
+                <div class="feature-glass-card">
+                    <div class="feature-icon">🎤</div>
+                    <h3>Suivi Audio Karaoké Mot à Mot</h3>
+                    <p>Chaque mot possède son horodatage exact à la milliseconde et s'illumine en direct pendant l'écoute (activable/désactivable dans les Paramètres). Cliquez sur n'importe quel mot pour écouter ce passage exact (0.5x à 4.0x).</p>
+                </div>
+                <div class="feature-glass-card">
+                    <div class="feature-icon">👥</div>
+                    <h3>Identification Auto Nom &amp; Rôle</h3>
+                    <p>La diarisation sépare les voix automatiquement, et lors du résumé IA Skribo lit le contexte des échanges pour attribuer les vrais Noms et Rôles (ex. <em>Marie (Présidente)</em>, <em>Prof. Martin</em>).</p>
+                </div>
+                <div class="feature-glass-card">
+                    <div class="feature-icon">✂️</div>
+                    <h3>Chapitres Auto de 30 Minutes</h3>
+                    <p>Une AG de 2 heures ou un séminaire de 3 heures ? Skribo découpe automatiquement les fichiers de plus de 30 minutes sur les silences naturels en chapitres numérotés — <code>(1/4)</code>, <code>(2/4)</code>, <code>(3/4)</code>, <code>(4/4)</code>.</p>
+                </div>
+                <div class="feature-glass-card">
+                    <div class="feature-icon">🧠</div>
+                    <h3>Résumés IA &amp; Actions à Suivre</h3>
+                    <p>Générez en un clic une synthèse exécutive, des points clés horodatés cliquables et la liste des décisions et tâches (Action Items) dans la langue de l'enregistrement.</p>
+                </div>
+                <div class="feature-glass-card">
+                    <div class="feature-icon">📤</div>
+                    <h3>Export Word, Markdown, HTML &amp; SRT</h3>
+                    <p>Exportez vos transcriptions et résumés vers Microsoft Word (<code>.docx</code>), Markdown (<code>.md</code> pour Notion/Obsidian), HTML ou sous-titres <code>.srt</code> / <code>.vtt</code>.</p>
+                </div>
+                <div class="feature-glass-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Privé, Chiffré &amp; Synchronisé</h3>
+                    <p>Enregistrez en direct sur Android ou importez MP3, WAV, M4A, MP4, WebM, FLAC ou OGG sur le Web. Compte strictement privé, chiffré et supprimable définitivement en un clic.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- On-Demand Pricing & Competitor Comparison -->
+    <section id="pricing" class="section-padding bg-darker">
+        <div class="container">
+            <h2 class="section-title">Paiement à la Demande : Économisez jusqu'à 95 % face aux abonnements</h2>
+            <p class="section-lead">
+                Pourquoi payer 20 $ à 30 $ chaque mois (240 $–360 $/an) pour un abonnement qui dort entre deux réunions ou sessions d'examens ? Sur Skribo, vous payez uniquement vos minutes — et vos crédits <strong>n'expirent jamais</strong>.
+            </p>
+
+            <div class="packs-grid">
+                <div class="pack-card">
+                    <h3>Essai Gratuit</h3>
+                    <div class="pack-price">0 $</div>
+                    <div class="pack-minutes">5 Minutes Offertes</div>
+                    <div class="pack-rate">Sans carte bancaire • Qualité complète</div>
+                </div>
+                <div class="pack-card">
+                    <h3>Pack Starter</h3>
+                    <div class="pack-price">0,99 $</div>
+                    <div class="pack-minutes">45 Minutes</div>
+                    <div class="pack-rate">~0,022 $/min • N'expire jamais</div>
+                </div>
+                <div class="pack-card">
+                    <h3>Pack Populaire</h3>
+                    <div class="pack-price">4,99 $</div>
+                    <div class="pack-minutes">300 Minutes (5 h)</div>
+                    <div class="pack-rate">~0,017 $/min • N'expire jamais</div>
+                </div>
+                <div class="pack-card pack-featured">
+                    <span class="pack-badge">Meilleur Rapport — 0,01 $/min</span>
+                    <h3>Pack Pro</h3>
+                    <div class="pack-price">9,99 $</div>
+                    <div class="pack-minutes">1 000 Minutes (16,7 h)</div>
+                    <div class="pack-rate">0,01 $/min • N'expire jamais</div>
+                </div>
+            </div>
+
+            <div class="table-wrap">
+                <table class="skribo-table">
+                    <thead>
+                        <tr>
+                            <th>Critère de comparaison</th>
+                            <th>Skribo (Paiement à l'usage)</th>
+                            <th>Apps par abonnement (20 $–30 $/mois)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Coût annuel pour un CA mensuel (18 h/an)</strong></td>
+                            <td><span class="status-yes">~10,98 $ / an (Économisez ~95 %)</span></td>
+                            <td><span class="status-no">240 $ – 360 $ / an</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Frais mensuels récurrents</strong></td>
+                            <td><span class="status-yes">0 $ / mois — Zéro abonnement</span></td>
+                            <td><span class="status-no">Prélèvement mensuel ou annuel automatique</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Expiration des minutes inutilisées</strong></td>
+                            <td><span class="status-yes">N'expirent jamais</span></td>
+                            <td><span class="status-no">Perdues à la fin de chaque mois</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Suivi Karaoké au mot près</strong></td>
+                            <td><span class="status-yes">✔ Inclus (synchro 20 Hz, désactivable)</span></td>
+                            <td>Souvent limité au paragraphe ou plan Pro</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Identification auto Nom &amp; Rôle IA</strong></td>
+                            <td><span class="status-yes">✔ Inclus dans chaque résumé</span></td>
+                            <td>Souvent manuel ou réservé aux plans Entreprise</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Exports (.docx, .md, .html, .srt, .vtt)</strong></td>
+                            <td><span class="status-yes">✔ Tous les formats inclus</span></td>
+                            <td>DOCX / SRT souvent verrouillés derrière un palier payant</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section-padding">
+        <div class="container">
+            <h2 class="section-title">De l'audio au document final en 3 étapes</h2>
+            <div class="workflow-track">
+                <div class="workflow-step">
+                    <div class="step-number">1</div>
+                    <h4>Enregistrez ou importez</h4>
+                    <p>Enregistrez en direct sur Android ou le Web, ou déposez vos fichiers MP3, WAV, M4A, MP4 ou WebM. Les longs audios se découpent automatiquement par 30 min.</p>
+                </div>
+                <div class="workflow-step">
+                    <div class="step-number">2</div>
+                    <h4>Transcription &amp; Intervenants IA</h4>
+                    <p>Obtenez les horodatages au mot près, la diarisation, l'identification auto des Noms/Rôles et le résumé exécutif IA.</p>
+                </div>
+                <div class="workflow-step">
+                    <div class="step-number">3</div>
+                    <h4>Vérifiez en Karaoké &amp; Exportez</h4>
+                    <p>Cliquez sur n'importe quel mot pour réécouter la milliseconde exacte, ajustez si besoin et exportez en Word, Markdown, HTML ou SRT/VTT.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guides & Resources -->
+    <section class="section-padding bg-darker">
+        <div class="container">
+            <h2 class="section-title">Guides pratiques sur le blog Skribo</h2>
+            <div class="guides-grid">
+                <a class="guide-link-card" href="https://skribo.xyz/blog/fr/pay-as-you-go-ai-transcription-no-subscription/" target="_blank" rel="noopener">
+                    <h3>Transcription IA sans abonnement : Comparatif 2026</h3>
+                    <p>Calcul complet des coûts annuels entre le paiement à l'usage dès 0,01 $/min et les abonnements à 20–30 $/mois.</p>
+                </a>
+                <a class="guide-link-card" href="https://skribo.xyz/blog/fr/best-ai-transcription-board-secretaries/" target="_blank" rel="noopener">
+                    <h3>Meilleur outil IA pour secrétaires de conseil et syndics</h3>
+                    <p>Méthode étape par étape pour rédiger des procès-verbaux et AG irréprochables en un temps record.</p>
+                </a>
+                <a class="guide-link-card" href="https://skribo.xyz/blog/fr/how-to-transcribe-lectures-students/" target="_blank" rel="noopener">
+                    <h3>Comment transcrire ses cours universitaires automatiquement</h3>
+                    <p>Transformez vos cours de 90 minutes en fiches Obsidian/Notion consultables grâce au lecteur Karaoké.</p>
+                </a>
+                <a class="guide-link-card" href="https://skribo.xyz/blog/fr/how-to-transcribe-interview-automatically/" target="_blank" rel="noopener">
+                    <h3>Transcrire vos entretiens de mémoire ou thèse par IA</h3>
+                    <p>Accélérez votre analyse qualitative, vérifiez chaque verbatim et anonymisez les participants en un clic.</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">Questions fréquentes</h2>
+            <div class="faq-list">
+                <details class="faq-item" open>
+                    <summary>Combien coûte Skribo par rapport aux applications par abonnement ?</summary>
+                    <p>Skribo fonctionne <strong>100 % au paiement à l'usage sans aucun abonnement mensuel</strong>. Vous démarrez avec <strong>5 minutes gratuites</strong> (sans carte bancaire). Les packs coûtent <strong>0,99 $ (45 min)</strong>, <strong>4,99 $ (300 min / 5 h)</strong> et <strong>9,99 $ (1 000 min / 16,7 h — soit 0,01 $/min)</strong>, et les crédits n'expirent jamais.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Comment Skribo identifie-t-il automatiquement le nom et le rôle des intervenants ?</summary>
+                    <p>La diarisation acoustique sépare chaque voix. Ensuite, lors du résumé IA, Skribo analyse les présentations, tours de table et prénoms prononcés pour étiqueter les locuteurs avec leurs vrais Noms et Rôles (ex. <em>Marie (Présidente)</em>, <em>Thomas (Trésorier)</em>). Vous pouvez aussi renommer un locuteur globalement en un clic.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Skribo gère-t-il les assemblées générales ou cours de 2 à 3 heures ?</summary>
+                    <p>Oui. Tout enregistrement de plus de 30 minutes est découpé automatiquement sur des pauses naturelles en chapitres numérotés — <code>(1/4)</code>, <code>(2/4)</code>, <code>(3/4)</code>, <code>(4/4)</code> — chacun avec son lecteur synchronisé, ses locuteurs et son résumé IA.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Qu'est-ce que le suivi Karaoké et peut-on le désactiver ?</summary>
+                    <p>Chaque mot individuel est synchronisé à la milliseconde et s'illumine en direct pendant la lecture. Un clic sur n'importe quel mot ou phrase lance l'audio exactement à cet instant. Vous pouvez activer ou désactiver le mode Karaoké à tout moment dans les Paramètres.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Quels formats audio, langues et exports sont supportés ?</summary>
+                    <p>Importez MP3, M4A, WAV, MP4, MOV, WebM, FLAC, OGG ou AAC — ou enregistrez en direct — dans <strong>plus de 85 langues</strong>. Exportez en Microsoft Word (<code>.docx</code>), Markdown (<code>.md</code>), HTML et sous-titres <code>.srt</code> / <code>.vtt</code>.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Mes crédits et transcriptions se synchronisent-ils entre le Web et Android ?</summary>
+                    <p>Oui. Connectez-vous avec le même compte sur <a href="https://skribo.xyz" style="color: var(--skribo-cyan);">skribo.xyz</a> et sur l'application Android Google Play : votre solde sans expiration et vos documents restent synchronisés et chiffrés.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="section-padding cta-section">
+        <div class="container">
+            <h2>Arrêtez de payer des abonnements de transcription inutilisés</h2>
+            <p>Essayez Skribo avec 5 minutes gratuites — sans carte bancaire — et profitez du suivi Karaoké mot à mot, de l'identification auto des intervenants et du tarif à 0,01 $/min.</p>
+            <div class="hero-cta-row" style="justify-content: center;">
+                <a href="https://skribo.xyz" target="_blank" rel="noopener" class="btn-skribo">
+                    Ouvrir Skribo Web Gratuitement &rarr;
+                </a>
+                <a href="https://play.google.com/store/apps/details?id=com.skribo.app" target="_blank" rel="noopener" class="btn-skribo-outline">
+                    Télécharger sur Google Play
+                </a>
+            </div>
+            <p class="page-meta-strip">
+                Publié par <a href="fr.html" style="color: var(--skribo-cyan); text-decoration: none;">Jajoflo Studio</a> • Dernière mise à jour : <time datetime="2026-12-04">4 décembre 2026</time> • Version 1.44
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="section-padding"
+        style="background-color: #03050c; border-top: 1px solid rgba(255,255,255,0.06); padding-bottom: 2rem;">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>Jajoflo Studio</h3>
+                <p>Applications Android, Wear OS et Web indépendantes conçues pour la clarté, l'utilité et des prix justes.</p>
+                <a href="fr.html" style="margin-top: 15px; display: inline-block;">&larr; Retour au Studio</a>
+            </div>
+            <div class="footer-col">
+                <h3>Plateformes Skribo</h3>
+                <a href="https://skribo.xyz" target="_blank" rel="noopener">Application Web Skribo (skribo.xyz)</a>
+                <a href="https://play.google.com/store/apps/details?id=com.skribo.app" target="_blank" rel="noopener">Google Play (Android)</a>
+                <a href="https://skribo.xyz/blog/fr/" target="_blank" rel="noopener">Blog &amp; Guides Skribo</a>
+            </div>
+            <div class="footer-col">
+                <h3>Mentions légales &amp; Support</h3>
+                <p>Courriel : <a href="mailto:jajoflodev@gmail.com">jajoflodev@gmail.com</a></p>
+                <a href="skribo-privacy-fr.html">Politique de confidentialité (FR)</a>
+                <a href="skribo-terms-fr.html">Conditions d'utilisation (FR)</a>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; <span id="year"></span> Jajoflo Studio. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+
+</html>

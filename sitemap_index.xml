@@ -79,6 +79,18 @@
       <priority>0.6</priority>
    </url>
    <url>
+      <loc>https://jajoflo.github.io/skribo-en.html</loc>
+      <lastmod>2026-12-04</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.95</priority>
+   </url>
+   <url>
+      <loc>https://jajoflo.github.io/skribo-fr.html</loc>
+      <lastmod>2026-12-04</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.95</priority>
+   </url>
+   <url>
       <loc>https://jajoflo.github.io/skribo-privacy-en.html</loc>
       <lastmod>2026-04-12</lastmod>
       <changefreq>yearly</changefreq>

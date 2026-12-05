@@ -1,4 +1,17 @@
 User-agent: *
 Allow: /
 
+# Explicitly welcome AI search crawlers (GEO)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
 Sitemap: https://jajoflo.github.io/sitemap_index.xml
