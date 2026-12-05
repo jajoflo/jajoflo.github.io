@@ -14,4 +14,5 @@ Allow: /
 User-agent: Claude-Web
 Allow: /
 
+Sitemap: https://jajoflo.github.io/sitemap.xml
 Sitemap: https://jajoflo.github.io/sitemap_index.xml
