@@ -2,21 +2,45 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
    <url>
       <loc>https://jajoflo.github.io/</loc>
-      <lastmod>2026-04-12</lastmod>
+      <lastmod>2026-12-04</lastmod>
       <changefreq>monthly</changefreq>
       <priority>1.0</priority>
    </url>
    <url>
       <loc>https://jajoflo.github.io/en.html</loc>
-      <lastmod>2026-04-12</lastmod>
+      <lastmod>2026-12-04</lastmod>
       <changefreq>monthly</changefreq>
       <priority>1.0</priority>
    </url>
    <url>
       <loc>https://jajoflo.github.io/fr.html</loc>
-      <lastmod>2026-04-12</lastmod>
+      <lastmod>2026-12-04</lastmod>
       <changefreq>monthly</changefreq>
       <priority>1.0</priority>
+   </url>
+   <url>
+      <loc>https://jajoflo.github.io/spurilo-en.html</loc>
+      <lastmod>2026-12-04</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.95</priority>
+   </url>
+   <url>
+      <loc>https://jajoflo.github.io/spurilo-fr.html</loc>
+      <lastmod>2026-12-04</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.95</priority>
+   </url>
+   <url>
+      <loc>https://jajoflo.github.io/spurilo-privacy-en.html</loc>
+      <lastmod>2026-12-04</lastmod>
+      <changefreq>yearly</changefreq>
+      <priority>0.6</priority>
+   </url>
+   <url>
+      <loc>https://jajoflo.github.io/spurilo-privacy-fr.html</loc>
+      <lastmod>2026-12-04</lastmod>
+      <changefreq>yearly</changefreq>
+      <priority>0.6</priority>
    </url>
    <url>
       <loc>https://jajoflo.github.io/clearsight-en.html</loc>

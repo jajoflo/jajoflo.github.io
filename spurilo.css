@@ -1,0 +1,472 @@
+/* --- spurilo.css - Dedicated Styles for Spurilo Speed Landing Pages (FR & EN) --- */
+
+:root {
+    --spurilo-bg: #040b1a;
+    --spurilo-surface: #0b162c;
+    --spurilo-surface-alt: #10203d;
+    --spurilo-cyan: #00e5ff;
+    --spurilo-green: #00e676;
+    --spurilo-pink: #ff2a5f;
+    --spurilo-orange: #ff9800;
+    --spurilo-border: rgba(0, 229, 255, 0.16);
+}
+
+.spurilo-page {
+    background-color: var(--spurilo-bg);
+}
+
+.spurilo-page .bg-darker {
+    background-color: #020611;
+}
+
+/* --- Hero --- */
+.hero-spurilo {
+    min-height: 92vh;
+    height: auto;
+    padding: 130px 0 80px;
+    background:
+        radial-gradient(circle at 80% 18%, rgba(0, 229, 255, 0.16) 0%, transparent 45%),
+        radial-gradient(circle at 18% 82%, rgba(0, 230, 118, 0.12) 0%, transparent 48%),
+        linear-gradient(180deg, #040b1a 0%, #071329 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-spurilo-grid {
+    display: grid;
+    grid-template-columns: 1.25fr 0.95fr;
+    align-items: center;
+    gap: 50px;
+    text-align: left;
+}
+
+.hero-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(0, 229, 255, 0.1);
+    border: 1px solid rgba(0, 229, 255, 0.3);
+    color: var(--spurilo-cyan);
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 0.88rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 1.25rem;
+}
+
+.hero-spurilo h1 {
+    font-size: 3.3rem;
+    line-height: 1.15;
+    margin-bottom: 1.25rem;
+    background: linear-gradient(120deg, #ffffff 0%, #8bf5ff 55%, var(--spurilo-green) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-spurilo .lead {
+    font-size: 1.2rem;
+    color: #c7d6ec;
+    margin-bottom: 1.75rem;
+    max-width: 620px;
+}
+
+.hero-badges-left {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 2rem;
+}
+
+.spurilo-pill {
+    background: rgba(16, 32, 61, 0.85);
+    border: 1px solid var(--spurilo-border);
+    padding: 8px 14px;
+    border-radius: 999px;
+    font-size: 0.9rem;
+    color: #e6f2ff;
+}
+
+.hero-cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    align-items: center;
+}
+
+.btn-spurilo {
+    background: linear-gradient(135deg, var(--spurilo-cyan), var(--spurilo-green));
+    color: #04101c;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 1rem;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 10px 28px rgba(0, 229, 255, 0.25);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.btn-spurilo:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 34px rgba(0, 229, 255, 0.42);
+}
+
+.btn-spurilo-outline {
+    background: transparent;
+    color: #ffffff;
+    border: 1.5px solid rgba(255, 255, 255, 0.35);
+    padding: 13px 24px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 0.96rem;
+    text-decoration: none;
+    transition: border-color 0.25s ease, color 0.25s ease, background-color 0.25s ease;
+}
+
+.btn-spurilo-outline:hover {
+    border-color: var(--spurilo-cyan);
+    color: var(--spurilo-cyan);
+    background-color: rgba(0, 229, 255, 0.08);
+}
+
+.hero-subnote {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    color: #93a9c9;
+}
+
+/* --- Watch Bezel Visual --- */
+.hero-visual {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.watch-stage {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+}
+
+.watch-bezel {
+    width: 270px;
+    height: 270px;
+    border-radius: 50%;
+    padding: 12px;
+    background: linear-gradient(145deg, #273752, #0d1626);
+    box-shadow:
+        0 25px 60px rgba(0, 0, 0, 0.7),
+        0 0 0 2px rgba(0, 229, 255, 0.28),
+        0 0 40px rgba(0, 229, 255, 0.16);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.watch-bezel img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+}
+
+.watch-bezel-sm {
+    width: 150px;
+    height: 150px;
+    padding: 8px;
+    opacity: 0.92;
+}
+
+.hero-brand-lockup {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: rgba(11, 22, 44, 0.85);
+    border: 1px solid var(--spurilo-border);
+    padding: 10px 18px;
+    border-radius: 16px;
+}
+
+.hero-brand-lockup img {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+}
+
+.hero-brand-lockup strong {
+    display: block;
+    color: #fff;
+    font-size: 1rem;
+}
+
+.hero-brand-lockup span {
+    font-size: 0.85rem;
+    color: #9bb1cf;
+}
+
+/* --- GEO TL;DR Box --- */
+.tldr-box {
+    background: linear-gradient(135deg, rgba(0, 229, 255, 0.08), rgba(0, 230, 118, 0.05));
+    border: 1px solid var(--spurilo-border);
+    border-left: 4px solid var(--spurilo-cyan);
+    border-radius: 16px;
+    padding: 26px 30px;
+    margin-top: -20px;
+}
+
+.tldr-box h2 {
+    font-size: 1.25rem;
+    color: var(--spurilo-cyan);
+    margin-bottom: 10px;
+}
+
+.tldr-box p {
+    color: #d6e4f7;
+    font-size: 1.04rem;
+    margin: 0;
+}
+
+/* --- Sports Grid --- */
+.sports-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+    margin-top: 2rem;
+}
+
+.sport-card {
+    background: var(--spurilo-surface);
+    border: 1px solid var(--spurilo-border);
+    border-radius: 18px;
+    padding: 26px 22px;
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.sport-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--spurilo-cyan);
+}
+
+.sport-card .sport-tag {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: rgba(0, 229, 255, 0.12);
+    color: var(--spurilo-cyan);
+    margin-bottom: 12px;
+}
+
+.sport-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.sport-card p {
+    color: #adc0dc;
+    font-size: 0.96rem;
+}
+
+/* --- Screenshots Showcase --- */
+.screens-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 28px;
+    margin-top: 2.5rem;
+    align-items: start;
+}
+
+.screen-card {
+    background: var(--spurilo-surface);
+    border: 1px solid var(--spurilo-border);
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+}
+
+.screen-card img.phone-shot {
+    width: 100%;
+    max-width: 260px;
+    border-radius: 16px;
+    box-shadow: 0 14px 32px rgba(0, 0, 0, 0.55);
+    margin-bottom: 14px;
+}
+
+.screen-card .watch-shot-wrap {
+    width: 210px;
+    height: 210px;
+    margin: 14px auto 20px;
+    border-radius: 50%;
+    padding: 10px;
+    background: linear-gradient(145deg, #273752, #0d1626);
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.6), 0 0 0 2px rgba(0, 229, 255, 0.25);
+}
+
+.screen-card .watch-shot-wrap img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.screen-card h3 {
+    font-size: 1.15rem;
+    color: #ffffff;
+    margin-bottom: 6px;
+}
+
+.screen-card p {
+    font-size: 0.92rem;
+    color: #9db2d1;
+}
+
+/* --- Tables (Compatibility & Comparison) --- */
+.table-wrap {
+    overflow-x: auto;
+    margin-top: 2rem;
+    border-radius: 16px;
+    border: 1px solid var(--spurilo-border);
+    background: var(--spurilo-surface);
+}
+
+.spurilo-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 0.96rem;
+}
+
+.spurilo-table th,
+.spurilo-table td {
+    padding: 16px 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.spurilo-table thead th {
+    background: var(--spurilo-surface-alt);
+    color: var(--spurilo-cyan);
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.82rem;
+    letter-spacing: 0.6px;
+}
+
+.spurilo-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.spurilo-table tbody td {
+    color: #d5e2f5;
+}
+
+.status-yes {
+    color: var(--spurilo-green);
+    font-weight: 700;
+}
+
+.status-note {
+    color: var(--spurilo-orange);
+    font-weight: 700;
+}
+
+.status-no {
+    color: #ff7b93;
+    font-weight: 700;
+}
+
+/* --- FAQ Accordion --- */
+.faq-list {
+    max-width: 860px;
+    margin: 2.2rem auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.faq-item {
+    background: var(--spurilo-surface);
+    border: 1px solid var(--spurilo-border);
+    border-radius: 14px;
+    padding: 18px 22px;
+}
+
+.faq-item summary {
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 1.06rem;
+    color: #ffffff;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item summary::after {
+    content: '+';
+    font-size: 1.4rem;
+    color: var(--spurilo-cyan);
+    flex-shrink: 0;
+}
+
+.faq-item[open] summary::after {
+    content: '−';
+}
+
+.faq-item p {
+    margin-top: 12px;
+    color: #bdd0ea;
+    line-height: 1.7;
+}
+
+/* --- Meta Strip --- */
+.page-meta-strip {
+    text-align: center;
+    color: #8ba1c2;
+    font-size: 0.9rem;
+    margin-top: 1.5rem;
+}
+
+/* --- Responsive --- */
+@media (max-width: 960px) {
+    .hero-spurilo-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero-spurilo h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero-spurilo .lead {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-badges-left,
+    .hero-cta-row {
+        justify-content: center;
+    }
+
+    .watch-bezel-sm {
+        display: none;
+    }
+}

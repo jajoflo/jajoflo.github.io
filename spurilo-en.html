@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Spurilo Speed: standalone Wear OS GPS speedometer for Windsurfing, Wingfoiling, Kitesurfing & Sailing. Vmax 2s/10s, knots, jump height & OpenStreetMap. No subscription.">
+    <meta name="keywords"
+        content="Spurilo Speed, Wear OS windsurfing app, Galaxy Watch wingfoil GPS, kitesurf jump tracker Wear OS, Pixel Watch windsurf speed, knots speedometer, Vmax 2s 10s, GP3S speedsurfing, sailing watch app, GPX export Strava Insta360">
+    <meta name="author" content="Jajoflo Studio">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://jajoflo.github.io/spurilo-en.html">
+    <link rel="alternate" hreflang="en" href="https://jajoflo.github.io/spurilo-en.html">
+    <link rel="alternate" hreflang="fr" href="https://jajoflo.github.io/spurilo-fr.html">
+    <link rel="alternate" hreflang="x-default" href="https://jajoflo.github.io/spurilo-en.html">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://jajoflo.github.io/spurilo-en.html">
+    <meta property="og:title" content="Spurilo Speed – Wear OS GPS Tracker for Windsurf, Wingfoil & Kite">
+    <meta property="og:description"
+        content="Turn your Wear OS smartwatch (Galaxy Watch, Pixel Watch, OnePlus Watch) into a standalone GPS speedometer & jump tracker for Windsurfing, Wingfoiling, Kitesurfing, and Sailing. One-time Pro unlock, no subscription.">
+    <meta property="og:image" content="https://jajoflo.github.io/assets/spurilo/spurilo-og.jpg">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="fr_CA">
+    <meta property="og:site_name" content="Jajoflo Studio">
+    <meta property="article:modified_time" content="2026-12-04">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://jajoflo.github.io/spurilo-en.html">
+    <meta name="twitter:title" content="Spurilo Speed – Wear OS GPS Tracker for Windsurf, Wingfoil & Kite">
+    <meta name="twitter:description"
+        content="Standalone 1 Hz GPS watch app for wind sports: Vmax 2s/10s, knots, planing stats, jump height & OpenStreetMap tracks. 3 free real sessions + one-time Pro unlock.">
+    <meta name="twitter:image" content="https://jajoflo.github.io/assets/spurilo/spurilo-og.jpg">
+
+    <!-- Android App Links -->
+    <meta property="al:android:url" content="https://play.google.com/store/apps/details?id=com.jajoflostudio.spurilospeed">
+    <meta property="al:android:app_name" content="Spurilo Speed">
+    <meta property="al:android:package" content="com.jajoflostudio.spurilospeed">
+
+    <title>Spurilo Speed – Wear OS GPS Tracker for Windsurf, Wingfoil &amp; Kite</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="clearsight.css">
+    <link rel="stylesheet" href="spurilo.css">
+
+    <!-- Structured Data: SoftwareApplication -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Spurilo Speed",
+      "alternateName": "Spurilo: Windsurf & Kite GPS",
+      "operatingSystem": "Wear OS 4+, Android 8.0+",
+      "applicationCategory": "SportsApplication",
+      "softwareVersion": "1.0.20",
+      "datePublished": "2026-09-01",
+      "dateModified": "2026-12-04",
+      "inLanguage": ["en", "fr", "de", "es", "it", "nl"],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "description": "Free download including 3 full real sessions on the water, with an optional one-time lifetime Spurilo Pro unlock and zero recurring subscription."
+      },
+      "description": "Standalone Wear OS smartwatch GPS speedometer and Android companion app built for Windsurfing, Wingfoiling, Kitesurfing, and Sailing: Vmax 2s/10s, knots, planing analytics, barometer + 3D accelerometer jump height detection, OpenStreetMap speed-gradient tracks, and GPX/CSV export.",
+      "featureList": [
+        "100% standalone 1 Hz GPS recording on Wear OS 4+ smartwatches with phone left dry on shore",
+        "Live speed, Vmax 2s, Vmax 10s (GP3S speedsurfing standards), and moving average",
+        "Instant nautical units: Knots (kts/NM), km/h, and mph",
+        "Built-in Water Lock touch protection against seawater and spray",
+        "Jump height and hang time detection via barometer + 3D accelerometer + gravity + GPS sensor fusion for Kitesurfing and Wingfoiling",
+        "Automatic windsurfing planing distance and percentage (> 22 km/h)",
+        "Interactive OpenStreetMap speed-gradient tracks with synchronized speed & heart-rate charts",
+        "One-tap GPX and CSV exports, Google Health Connect sync, and 100% local on-device storage with no forced account"
+      ],
+      "image": "https://jajoflo.github.io/spurilo-logo.png",
+      "screenshot": [
+        "https://jajoflo.github.io/assets/spurilo/watch-live.png",
+        "https://jajoflo.github.io/assets/spurilo/phone-map-en.png",
+        "https://jajoflo.github.io/assets/spurilo/phone-records-en.png"
+      ],
+      "url": "https://jajoflo.github.io/spurilo-en.html",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.jajoflostudio.spurilospeed",
+      "author": {
+        "@type": "Organization",
+        "name": "Jajoflo Studio",
+        "url": "https://jajoflo.github.io/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Jajoflo Studio",
+        "url": "https://jajoflo.github.io/"
+      }
+    }
+    </script>
+
+    <!-- Structured Data: BreadcrumbList -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Jajoflo Studio",
+          "item": "https://jajoflo.github.io/en.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Spurilo Speed",
+          "item": "https://jajoflo.github.io/spurilo-en.html"
+        }
+      ]
+    }
+    </script>
+
+    <!-- Structured Data: FAQPage -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which smartwatches are compatible with Spurilo Speed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Spurilo Speed works on any Wear OS 4+ smartwatch with built-in GPS, including Samsung Galaxy Watch 4, 5, 6, 7, FE, and Ultra, Google Pixel Watch 1, 2, and 3, OnePlus Watch 2, 2R, and 3, Mobvoi TicWatch Pro 5 / Enduro / Atlas, Xiaomi Watch 2 / 2 Pro, and OPPO Watch X. The companion app requires Android 8.0 or higher. Garmin and Apple Watch devices are not supported."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I leave my smartphone on the beach while windsurfing, wingfoiling, or kitesurfing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The Spurilo Speed Wear OS app runs 100% standalone on your wrist: it records 1 Hz GPS speed, Vmax 2s and 10s, jump height, hang time, and heart rate (BPM) without needing your phone nearby. Once back on shore, sessions sync wirelessly to your Android smartphone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does Spurilo Speed measure jump height and hang time?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For kitesurfing and wingfoiling, Spurilo Speed fuses four watch sensors in real time: the barometric pressure sensor (10–20 Hz), 3D linear accelerometer (50 Hz), world-frame gravity vector, and GPS approach speed, protected by 8 sport-tuned anti-chop filters. On watches without a barometer, an automatic IMU ballistic fallback estimates jump height from measured hang time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Spurilo Speed require a monthly subscription or cloud account?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. You get 3 complete real sessions on the water for free (plus unlimited demo sessions). After that, Spurilo Pro unlocks forever with a single one-time purchase—no monthly or yearly subscription. No account registration is required, and 100% of your GPS tracks remain stored locally on your devices."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I export GPS tracks to Strava, Google Earth, or Insta360 / GoPro telemetry overlays?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Any synced session can be exported in one tap as standard GPX or CSV files—compatible with Strava, Google Earth, and action-camera telemetry overlays—and synced with Google Health Connect."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does the watch handle seawater splashes on the touchscreen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Spurilo Speed includes a dedicated Water Lock button directly on the live tracking HUD to prevent accidental taps from seawater, waves, or wetsuit sleeves. Always verify your watch's water resistance rating (5 ATM or 10 ATM recommended for watersports) and rinse it with fresh water after saltwater sessions."
+          }
+        }
+      ]
+    }
+    </script>
+</head>
+
+<body class="spurilo-page">
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="en.html" class="logo">Jajoflo Studio</a>
+            <ul class="nav-links">
+                <li><a href="en.html#apps">All Apps</a></li>
+                <li><a href="#sports">Sports</a></li>
+                <li><a href="#watches">Wear OS Watches</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="spurilo-fr.html">Français</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-spurilo">
+        <div class="container hero-spurilo-grid">
+            <div>
+                <span class="hero-eyebrow">⚡ Wear OS 4+ &amp; Android • v1.0.20</span>
+                <h1>Wear OS GPS Speedometer &amp; Jump Tracker for Wind Sports</h1>
+                <p class="lead">
+                    Turn your Wear OS smartwatch (Galaxy Watch, Pixel Watch, OnePlus Watch…) into a rugged, standalone GPS speed HUD built for <strong>Windsurfing</strong>, <strong>Wingfoiling</strong>, <strong>Kitesurfing</strong>, and <strong>Sailing</strong>.
+                </p>
+
+                <div class="hero-badges-left">
+                    <span class="spurilo-pill">⌚ 100% standalone — leave your phone dry</span>
+                    <span class="spurilo-pill">🚀 Vmax 2s / 10s, Knots &amp; Jumps</span>
+                    <span class="spurilo-pill">🔓 One-time Pro unlock • No subscription</span>
+                </div>
+
+                <div class="hero-cta-row">
+                    <a href="https://play.google.com/store/apps/details?id=com.jajoflostudio.spurilospeed" target="_blank" rel="noopener"
+                        class="btn-spurilo">
+                        Get it on Google Play
+                    </a>
+                    <a href="#watches" class="btn-spurilo-outline">
+                        Check Compatible Watches
+                    </a>
+                </div>
+                <p class="hero-subnote">
+                    3 full real sessions free • 100% local privacy • Zero ads, no forced account.
+                </p>
+            </div>
+
+            <div class="hero-visual">
+                <div class="watch-stage">
+                    <div class="watch-bezel">
+                        <img src="assets/spurilo/watch-live.png" alt="Spurilo Speed live Wear OS HUD showing 28.0 km/h speed, 10s peak, heart rate BPM, and Water Lock button" fetchpriority="high">
+                    </div>
+                    <div class="watch-bezel watch-bezel-sm">
+                        <img src="assets/spurilo/watch-start.png" alt="Spurilo Speed Wear OS start screen with Windsurf sport selector, Knots unit, and GO button">
+                    </div>
+                </div>
+                <div class="hero-brand-lockup">
+                    <img src="spurilo-logo.png" alt="Spurilo Speed official app icon">
+                    <div>
+                        <strong>Spurilo Speed</strong>
+                        <span>Built by Jajoflo Studio • Wear OS &amp; Android</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- GEO Summary / TL;DR -->
+    <section class="section-padding" style="padding-top: 40px; padding-bottom: 40px;">
+        <div class="container">
+            <div class="tldr-box">
+                <h2>In short: what is Spurilo Speed?</h2>
+                <p>
+                    <dfn>Spurilo Speed</dfn> is defined as a dedicated wind-sports GPS telemetry app for <strong>Wear OS 4+</strong> smartwatches and <strong>Android 8.0+</strong> phones. Simply put, it records 1 Hz GPS speed directly on your wrist (in knots, km/h, or mph), calculates GP3S-standard <strong>Vmax 2s</strong> and <strong>Vmax 10s</strong> runs, tracks windsurfing planing time (&gt; 22 km/h), measures <strong>jump height and hang time</strong> for kitesurfing and wingfoiling, and logs heart rate—then syncs wirelessly to an interactive OpenStreetMap dashboard with GPX/CSV exports and a one-time Pro unlock with zero subscription.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Supported Wind Sports -->
+    <section id="sports" class="section-padding bg-darker">
+        <div class="container">
+            <h2 class="section-title">Engineered for Every Wind &amp; Foil Sport</h2>
+            <p class="section-lead">
+                Each discipline uses sport-specific thresholds calibrated for real chop, gusts, and on-water dynamics.
+            </p>
+            <div class="sports-grid">
+                <div class="sport-card">
+                    <span class="sport-tag">GP3S Standards</span>
+                    <h3>🏄 Windsurfing &amp; Speedsurfing</h3>
+                    <p>Real-time <strong>Vmax 2s</strong>, <strong>Vmax 10s</strong>, absolute top speed, and moving average. Automatic measurement of <strong>planing distance and percentage of time on the plane (&gt; 22 km/h)</strong>.</p>
+                </div>
+                <div class="sport-card">
+                    <span class="sport-tag">Speed + Jumps</span>
+                    <h3>🪽 Wingfoiling &amp; Foiling</h3>
+                    <p>Giant high-contrast digits readable while flying on foil, plus <strong>automatic jump detection</strong> (height &ge; 0.8 m and airtime) tuned to ignore wing-pumping motion.</p>
+                </div>
+                <div class="sport-card">
+                    <span class="sport-tag">Big Air + Hang Time</span>
+                    <h3>🪁 Kitesurfing</h3>
+                    <p>Multi-sensor fusion (barometer + 3D linear accelerometer + gravity vector + GPS) calibrated for <strong>Big Air jumps up to 8.5 s hang time</strong>—without strapping extra hardware to your board.</p>
+                </div>
+                <div class="sport-card">
+                    <span class="sport-tag">Knots &amp; NM</span>
+                    <h3>⛵ Dinghy Sailing &amp; Jet Ski</h3>
+                    <p>Live velocity in nautical knots (kts), distance in nautical miles (NM), and tack/jibe inspection on a color-coded OpenStreetMap speed-gradient track.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Watch + Phone Visual Showcase -->
+    <section id="screenshots" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">On the Water on Your Wrist, Post-Session on Your Phone</h2>
+            <p class="section-lead">
+                Glanceable high-contrast telemetry on your Wear OS AMOLED display, followed by deep session analytics as soon as you step back onto the beach.
+            </p>
+            <div class="screens-grid">
+                <div class="screen-card">
+                    <div class="watch-shot-wrap">
+                        <img src="assets/spurilo/watch-live.png" alt="Live Wear OS speedometer HUD with giant digits and Water Lock" loading="lazy">
+                    </div>
+                    <h3>Giant HUD &amp; Water Lock</h3>
+                    <p>Instant speed, Vmax, 10s peak, heart rate, and distance at a glance—plus one-tap touch lock for seawater.</p>
+                </div>
+                <div class="screen-card">
+                    <div class="watch-shot-wrap">
+                        <img src="assets/spurilo/watch-start.png" alt="Wear OS start screen selecting Windsurf and Knots" loading="lazy">
+                    </div>
+                    <h3>1-Tap Launch</h3>
+                    <p>Pick Windsurf, Wingfoil, Kitesurf, or Sailing, toggle Knots / km/h / mph, and hit GO for 1 Hz GPS logging.</p>
+                </div>
+                <div class="screen-card">
+                    <img class="phone-shot" src="assets/spurilo/phone-map-en.png" alt="Spurilo Speed Android companion app showing OpenStreetMap track, Vmax 2s 34.0 kts, Vmax 10s 31.5 kts, GPX and CSV exports" loading="lazy">
+                    <h3>Map, Telemetry &amp; Exports</h3>
+                    <p>Speed-gradient OpenStreetMap track, synchronized speed/BPM curves, Insta360/Strava GPX, CSV, and Health Connect.</p>
+                </div>
+                <div class="screen-card">
+                    <img class="phone-shot" src="assets/spurilo/phone-records-en.png" alt="Spurilo Speed Personal Records Hall of Fame on Android" loading="lazy">
+                    <h3>Personal Records Hall of Fame</h3>
+                    <p>Track all-time bests for Vmax 2s, Vmax 10s, average speed, distance, and jumps with progression history.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Compatible Wear OS Watches (SEO + GEO Magnet) -->
+    <section id="watches" class="section-padding bg-darker">
+        <div class="container">
+            <h2 class="section-title">Compatible Wear OS Smartwatches (Wear OS 4+)</h2>
+            <p class="section-lead">
+                Install Spurilo Speed directly from Google Play on your watch. Technical requirement: <strong>Wear OS 4 or higher (API 33+) with built-in GPS</strong> and an Android 8.0+ companion smartphone.
+            </p>
+            <div class="table-wrap">
+                <table class="spurilo-table">
+                    <thead>
+                        <tr>
+                            <th>Smartwatch Brand / Model</th>
+                            <th>Spurilo Compatibility</th>
+                            <th>On-Water Sensors &amp; Highlights</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Samsung Galaxy Watch Ultra &amp; Galaxy Watch 7</strong></td>
+                            <td><span class="status-yes">✔ 100% Compatible</span></td>
+                            <td>Dual-frequency GPS (L1+L5), built-in barometer for accurate jump height, up to 10 ATM (Ultra) / 5 ATM (Watch 7).</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Samsung Galaxy Watch 6 / 6 Classic, 5 / 5 Pro, 4 / 4 Classic, FE</strong></td>
+                            <td><span class="status-yes">✔ 100% Compatible</span></td>
+                            <td>Wear OS 4/5 (One UI Watch), built-in GPS &amp; barometer, 5 ATM water resistance. Widely used by windsurfers and wingfoilers.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Google Pixel Watch 3, Pixel Watch 2 &amp; Pixel Watch (Wear OS 4+)</strong></td>
+                            <td><span class="status-yes">✔ 100% Compatible</span></td>
+                            <td>High-brightness AMOLED display, integrated GPS, barometric altimeter, 5 ATM. Natively tested on Pixel Watch layouts.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>OnePlus Watch 3, OnePlus Watch 2 &amp; 2R</strong></td>
+                            <td><span class="status-yes">✔ 100% Compatible</span></td>
+                            <td>Dual-band GPS, barometer, extended multi-day battery life for long wind sessions, 5 ATM.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Mobvoi TicWatch Pro 5, Pro 5 Enduro &amp; Atlas</strong></td>
+                            <td><span class="status-yes">✔ 100% Compatible (Wear OS 4)</span></td>
+                            <td>Multi-GNSS GPS + barometer, 5 ATM. Requires the Wear OS 4 system update.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Xiaomi Watch 2 / 2 Pro &amp; OPPO Watch X</strong></td>
+                            <td><span class="status-yes">✔ 100% Compatible (Wear OS 4)</span></td>
+                            <td>Dual-band GPS and barometer (model dependent), 5 ATM.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Wear OS 4+ watches without barometer</strong></td>
+                            <td><span class="status-note">✔ Compatible (IMU Jumps)</span></td>
+                            <td>Full GPS speed tracking; jump height automatically uses the sport-tuned IMU ballistic model.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Garmin, Apple Watch (watchOS), Coros, Huawei (HarmonyOS)</strong></td>
+                            <td><span class="status-no">✖ Not supported</span></td>
+                            <td>Proprietary watch operating systems outside Google Play / Wear OS.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="page-meta-strip">
+                Water-safety tip: always check your watch's water resistance rating (5 ATM or 10 ATM recommended for wind sports) and rinse your watch with fresh water after saltwater sessions.
+            </p>
+        </div>
+    </section>
+
+    <!-- Technical Highlights -->
+    <section id="features" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">Precision Telemetry Built for Real Water Conditions</h2>
+            <div class="features-grid">
+                <div class="feature-glass-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Vmax 2s, Vmax 10s &amp; Planing</h3>
+                    <p>Sliding-window speedsurfing algorithms aligned with GP3S standards: 2-second peak, best 10-second run, instant Vmax, and automatic windsurfing planing stats (&gt; 22 km/h).</p>
+                </div>
+                <div class="feature-glass-card">
+                    <div class="feature-icon">🪁</div>
+                    <h3>8-Layer Anti-Chop Jump Engine</h3>
+                    <p>World-frame vertical acceleration projection, GPS approach speed gate, 1.5 s delayed baseline buffer against hard edging, and median anti-Venturi filtering to eliminate false jumps.</p>
+                </div>
+                <div class="feature-glass-card">
+                    <div class="feature-icon">💧</div>
+                    <h3>Water Lock &amp; Ambient Tracking</h3>
+                    <p>Lock the touchscreen in one tap before launching. A dedicated Wear OS foreground service keeps GPS and heart-rate logging uninterrupted even when the display dims.</p>
+                </div>
+                <div class="feature-glass-card">
+                    <div class="feature-icon">🗺️</div>
+                    <h3>OpenStreetMap Speed Gradient</h3>
+                    <p>Inspect every reach, tack, and jibe on your phone with a color-coded velocity polyline paired with synchronized speed and heart-rate timeline charts.</p>
+                </div>
+                <div class="feature-glass-card">
+                    <div class="feature-icon">💾</div>
+                    <h3>GPX / CSV &amp; Health Connect</h3>
+                    <p>One-tap export to GPX and CSV for Strava, Google Earth, and action-camera telemetry overlays (Insta360, GoPro), plus seamless Google Health Connect workout sync.</p>
+                </div>
+                <div class="feature-glass-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>100% Local Privacy, No Account</h3>
+                    <p>Direct wireless watch-to-phone transfer via Google Wearable Data Layer. Zero cloud lock-in, zero ads, and your favorite secret wind spots never leave your devices.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Transparent Comparison Table -->
+    <section id="pricing" class="section-padding bg-darker">
+        <div class="container">
+            <h2 class="section-title">Fair Pricing Without Recurring Subscriptions</h2>
+            <p class="section-lead">
+                Why pay a monthly fee just to inspect your own GPS tracks? Test Spurilo Speed on the water for 3 full real sessions, then unlock Pro for life with a single purchase.
+            </p>
+            <div class="table-wrap">
+                <table class="spurilo-table">
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th>Spurilo Speed (Free Trial)</th>
+                            <th>Spurilo Pro (One-Time Unlock)</th>
+                            <th>Typical Subscription Apps</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Standalone Wear OS watch tracking</strong></td>
+                            <td><span class="status-yes">✔ Included (3 real sessions)</span></td>
+                            <td><span class="status-yes">✔ Unlimited forever</span></td>
+                            <td>Often gated behind paid tier</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Recurring billing</strong></td>
+                            <td><span class="status-yes">$0 / month</span></td>
+                            <td><span class="status-yes">$0 / month (one-time purchase)</span></td>
+                            <td>Monthly or annual subscription</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Built-in Jump Detection (Kite &amp; Wing)</strong></td>
+                            <td><span class="status-yes">✔ Included</span></td>
+                            <td><span class="status-yes">✔ Included</span></td>
+                            <td>Extra hardware or higher tier</td>
+                        </tr>
+                        <tr>
+                            <td><strong>OpenStreetMap, PR Dashboard &amp; GPX/CSV</strong></td>
+                            <td><span class="status-yes">✔ Included on 3 sessions + Demo</span></td>
+                            <td><span class="status-yes">✔ Unlimited across all sessions</span></td>
+                            <td>Exports frequently paywalled</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Account &amp; data privacy</strong></td>
+                            <td><span class="status-yes">No account • 100% local</span></td>
+                            <td><span class="status-yes">No account • 100% local</span></td>
+                            <td>Cloud account &amp; tracking</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section-padding">
+        <div class="container">
+            <h2 class="section-title">How It Works in 3 Steps</h2>
+            <div class="workflow-track">
+                <div class="workflow-step">
+                    <div class="step-number">1</div>
+                    <h4>Install on Watch &amp; Phone</h4>
+                    <p>Download Spurilo Speed from Google Play on both your Android smartphone and your Wear OS 4+ smartwatch.</p>
+                </div>
+                <div class="workflow-step">
+                    <div class="step-number">2</div>
+                    <h4>Select Your Sport &amp; Tap GO</h4>
+                    <p>Choose Windsurf, Wingfoil, Kitesurf, or Sailing, enable Water Lock, and leave your phone safe on shore.</p>
+                </div>
+                <div class="workflow-step">
+                    <div class="step-number">3</div>
+                    <h4>Analyze Runs, Jumps &amp; Export</h4>
+                    <p>Back on land, explore your color-coded track, jumps, personal records, and one-tap GPX/CSV exports.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section-padding bg-darker">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-list">
+                <details class="faq-item" open>
+                    <summary>Which smartwatches are compatible with Spurilo Speed?</summary>
+                    <p>Spurilo Speed runs on any <strong>Wear OS 4 or newer</strong> smartwatch with built-in GPS: Samsung Galaxy Watch 4, 5, 6, 7, FE, and Ultra, Google Pixel Watch 1, 2, and 3, OnePlus Watch 2, 2R, and 3, TicWatch Pro 5 / Enduro / Atlas, Xiaomi Watch 2 / 2 Pro, and OPPO Watch X. The companion app requires Android 8.0+. Garmin and Apple Watch devices are not supported.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Can I leave my phone on the beach while riding?</summary>
+                    <p>Yes! The Wear OS app records 100% independently on your wrist with built-in GPS, barometer, and heart-rate sensors. Leave your smartphone dry in your car or beach bag—sessions transfer automatically when you return in Bluetooth range.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>How accurate is jump height and hang time detection?</summary>
+                    <p>Spurilo Speed fuses barometric pressure (10–20 Hz), 3D linear acceleration (50 Hz), world-frame gravity, and GPS approach velocity with 8 anti-chop filters tuned per sport (supporting up to 8.5 s Big Air hang time in kitesurfing). On Wear OS watches without a barometer, an IMU kinematic model automatically estimates jump height.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Is there a monthly subscription or ad tracking?</summary>
+                    <p>Zero subscriptions and zero ads. You get <strong>3 full real sessions for free</strong> (plus unlimited demo sessions) to test Spurilo Speed on the water, and you can unlock <strong>Spurilo Pro forever via a single one-time Google Play purchase</strong>.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Can I export tracks to Strava, Google Earth, or Insta360 / GoPro videos?</summary>
+                    <p>Yes. Every synced session supports one-tap <strong>GPX</strong> and <strong>CSV</strong> export—ideal for Strava, Google Earth, and action-camera speed overlays—plus direct sync with <strong>Google Health Connect</strong>.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>How do I prevent water drops from triggering the touchscreen?</summary>
+                    <p>Tap the <strong>💧 Lock (Water Lock)</strong> pill directly on the live HUD before launching. It shields the screen from accidental taps caused by spray, waves, or wetsuit sleeves throughout your session.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="section-padding cta-section">
+        <div class="container">
+            <h2>Ready for the Next Gust?</h2>
+            <p>Install Spurilo Speed on your Wear OS smartwatch and Android phone, try 3 full real sessions on the water for free, and beat your personal speed records.</p>
+            <a href="https://play.google.com/store/apps/details?id=com.jajoflostudio.spurilospeed" target="_blank" rel="noopener"
+                class="btn-spurilo" style="margin-top: 10px;">
+                Get it on Google Play
+            </a>
+            <p class="page-meta-strip">
+                Published by <a href="en.html" style="color: var(--spurilo-cyan); text-decoration: none;">Jajoflo Studio</a> • Last updated: <time datetime="2026-12-04">December 4, 2026</time> • Version 1.0.20
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="section-padding"
+        style="background-color: #020611; border-top: 1px solid rgba(255,255,255,0.06); padding-bottom: 2rem;">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>Jajoflo Studio</h3>
+                <p>Independent Android &amp; Wear OS apps built for speed, clarity, and privacy.</p>
+                <a href="en.html" style="margin-top: 15px; display: inline-block;">&larr; Back to Studio</a>
+            </div>
+            <div class="footer-col">
+                <h3>Contact &amp; Support</h3>
+                <p>Email: <a href="mailto:jajoflodev@gmail.com">jajoflodev@gmail.com</a></p>
+                <a href="https://play.google.com/store/apps/details?id=com.jajoflostudio.spurilospeed" target="_blank" rel="noopener">Google Play Listing</a>
+            </div>
+            <div class="footer-col">
+                <h3>Spurilo Speed Legal</h3>
+                <a href="spurilo-privacy-en.html">Privacy Policy (EN)</a>
+                <a href="spurilo-privacy-fr.html">Politique de confidentialité (FR)</a>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; <span id="year"></span> Jajoflo Studio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+
+</html>
