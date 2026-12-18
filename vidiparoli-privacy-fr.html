@@ -86,45 +86,52 @@
 <body>
 
 <div class="container">
-    <a href="fr.html" class="nav-link">Retour au site principal</a>
+    <a href="vidiparoli-fr.html" class="nav-link">&larr; Retour à VidiParoli</a>
     <h1>Politique de confidentialité – VidiParoli</h1>
-    <p><em>Dernière mise à jour : Novembre 2026</em></p>
+    <p><em>Dernière mise à jour : Décembre 2026</em></p>
 
     <p><strong>VidiParoli</strong> (développée par <strong>Jajoflo Studio</strong>) est une application d'assistance à la Communication Suppléante et Alternative (CAA). Nous accordons une importance primordiale à la protection de la vie privée de nos utilisateurs, des enfants, des familles et des aidants.</p>
 
     <h3>1. Informations collectées et stockage local</h3>
     <ul>
-        <li><strong>Pictogrammes, catégories et préférences (Stockage local) :</strong> Vos catégories personnalisées, vos pictogrammes enregistrés, vos statistiques de fréquence d'utilisation (bigrammes prédictifs), vos préférences vocales et votre code NIP d'administration sont stockés <strong>localement sur votre appareil</strong> dans une base de données privée.</li>
+        <li><strong>Pictogrammes, catégories et préférences (Stockage local) :</strong> En mode gratuit, vos catégories personnalisées, vos pictogrammes enregistrés, vos statistiques de fréquence d'utilisation (bigrammes prédictifs et usage des catégories), vos préférences vocales et votre code NIP d'administration sont stockés <strong>exclusivement localement sur votre appareil</strong> dans une base de données privée (sauvegarde automatique Android désactivée).</li>
         <li><strong>Appareil photo et photos sélectionnées :</strong> L'autorisation d'accès à l'appareil photo (<code>android.permission.CAMERA</code>) est utilisée exclusivement dans le Mode Administrateur lorsque l'aidant choisit de créer un nouveau pictogramme à partir d'une photo.</li>
-        <li><strong>Identifiant technique et solde de crédits IA :</strong> Pour gérer vos crédits de création de pictogrammes IA (les 3 crédits gratuits de bienvenue et les packs achetés sur Google Play), l'application utilise un identifiant d'authentification anonyme via <strong>Google Firebase Authentication</strong> et conserve uniquement votre solde de crédits et l'historique des transactions associées dans <strong>Cloud Firestore</strong>.</li>
+        <li><strong>Identifiant technique et solde de crédits IA :</strong> Pour gérer vos crédits de création de pictogrammes IA (les 3 crédits gratuits de bienvenue, les packs et les crédits mensuels VidiParoli Pro), l'application utilise <strong>Google Firebase Authentication</strong> (anonyme par défaut, ou connexion Google/courriel optionnelle pour la sauvegarde cloud Pro) et conserve votre solde, votre statut Pro et l'historique des transactions dans <strong>Cloud Firestore</strong>.</li>
     </ul>
 
     <h3>2. Traitement des photos par Intelligence Artificielle (Éphémère)</h3>
     <ul>
-        <li>Lorsque vous utilisez la fonction « Photo vers Pictogramme Dessiné IA » en Mode Administrateur, la photo capturée ou choisie est transmise de manière chiffrée (HTTPS) via nos fonctions cloud sécurisées à l'<strong>API Google Gemini</strong> afin d'isoler le sujet principal et de générer une illustration vectorielle de style pictogramme.</li>
-        <li><strong>Aucun stockage serveur de vos photos :</strong> Nous ne conservons, ne stockons et n'archivons jamais vos photos ni les images générées sur nos serveurs. La photo est traitée en mémoire vive le temps de la génération (quelques secondes), puis immédiatement supprimée du serveur. L'icône finale est enregistrée uniquement sur le stockage interne de votre téléphone.</li>
-        <li>Si vous choisissez l'option « Photo Réelle (Gratuit) », l'image est recadrée et sauvegardée localement sur votre appareil sans aucun envoi pour génération d'image.</li>
+        <li>Lorsque vous utilisez la fonction « Dessin Pictogramme (1 crédit) » en Mode Administrateur, la photo capturée ou choisie est transmise de manière chiffrée (HTTPS) via nos fonctions cloud sécurisées à l'<strong>API Google Gemini</strong> afin d'isoler le sujet principal et de générer une illustration vectorielle de style pictogramme.</li>
+        <li><strong>Aucun entraînement ni archivage des photos sources :</strong> Les photos transmises pour la génération IA sont traitées temporairement en mémoire (avec <code>store: false</code>) puis immédiatement détruites.</li>
+        <li>Si vous choisissez l'option « Photo Réelle (Gratuit) », l'image est recadrée et sauvegardée exclusivement sur votre appareil sans aucun envoi vers l'IA ou le cloud.</li>
     </ul>
 
-    <h3>3. Achats intégrés et sécurité</h3>
+    <h3>3. Sauvegarde Cloud optionnelle &amp; Journal des phrases (VidiParoli Pro)</h3>
     <ul>
-        <li><strong>Google Play Billing :</strong> Tous les achats de packs de crédits pictogrammes (packs de 10, 20 ou 30 pictogrammes IA) sont traités directement et exclusivement par <strong>Google Play</strong>. Jajoflo Studio n'a jamais accès à vos informations bancaires ou de carte de paiement.</li>
+        <li><strong>Entièrement optionnel :</strong> La sauvegarde et synchronisation cloud sont désactivées par défaut et réservées aux abonnés <strong>VidiParoli Pro</strong> qui choisissent de connecter un compte Google ou courriel.</li>
+        <li><strong>Données synchronisées :</strong> Lorsque vous l'activez, vos réglages, catégories, pictogrammes, images personnalisées (stockées en privé dans <strong>Firebase Storage</strong>) et le journal des phrases dites sont chiffrés en transit et au repos sous votre espace privé (<code>users/{uid}</code>), accessible uniquement à votre compte.</li>
+        <li><strong>Journal des phrases dites :</strong> Les phrases prononcées ne sont enregistrées <strong>que lorsque VidiParoli Pro est actif</strong> afin d'aider les parents et orthophonistes à suivre les progrès. Vous pouvez effacer tout le journal (local et cloud) en un clic depuis les Paramètres.</li>
+    </ul>
+
+    <h3>4. Achats intégrés et sécurité</h3>
+    <ul>
+        <li><strong>Google Play Billing :</strong> Tous les achats de packs de crédits pictogrammes (10, 20 ou 30 pictogrammes IA) ainsi que l'abonnement optionnel VidiParoli Pro sont traités directement et exclusivement par <strong>Google Play</strong>. Jajoflo Studio n'a jamais accès à vos informations bancaires ou de carte de paiement.</li>
         <li><strong>Google Play Integrity / Firebase App Check :</strong> Nous utilisons l'API Play Integrity pour vérifier que les requêtes proviennent bien d'une version authentique de l'application VidiParoli et protéger le service contre les abus automatisés.</li>
     </ul>
 
-    <h3>4. Absence de publicité et de revente de données</h3>
+    <h3>5. Absence de publicité et de revente de données</h3>
     <ul>
         <li><strong>Aucune publicité :</strong> VidiParoli ne contient aucune bannière publicitaire ni aucun traqueur publicitaire tiers.</li>
         <li><strong>Aucune vente de données :</strong> Nous ne vendons, ne louons et ne partageons jamais vos données avec des courtiers en données ou des régies publicitaires.</li>
     </ul>
 
-    <h3>5. Suppression des données</h3>
+    <h3>6. Suppression des données</h3>
     <ul>
-        <li>Vous pouvez supprimer à tout moment vos pictogrammes et catégories personnalisés directement depuis le Mode Édition de l'application, ou effacer l'intégralité des données locales en désinstallant l'application.</li>
-        <li>Pour demander la suppression des métadonnées de crédits associées à votre identifiant anonyme Firebase, vous pouvez nous contacter à l'adresse <a href="mailto:jajoflodev@gmail.com">jajoflodev@gmail.com</a>.</li>
+        <li>Vous pouvez supprimer à tout moment vos pictogrammes, catégories ou le journal des phrases directement dans l'application, ou effacer l'intégralité des données locales en désinstallant l'application.</li>
+        <li>Pour demander la suppression complète de votre compte Firebase, de vos sauvegardes cloud et des métadonnées de crédits, contactez-nous à <a href="mailto:jajoflodev@gmail.com">jajoflodev@gmail.com</a>.</li>
     </ul>
 
-    <h3>6. Contact</h3>
+    <h3>7. Contact</h3>
     <p>Pour toute question relative à cette politique de confidentialité, contactez-nous à : <a href="mailto:jajoflodev@gmail.com">jajoflodev@gmail.com</a>.</p>
 
     <div class="footer">

@@ -86,45 +86,52 @@
 <body>
 
 <div class="container">
-    <a href="en.html" class="nav-link">Back to main site</a>
+    <a href="vidiparoli-en.html" class="nav-link">&larr; Back to VidiParoli</a>
     <h1>Privacy Policy – VidiParoli</h1>
-    <p><em>Last Updated: November 2026</em></p>
+    <p><em>Last Updated: December 2026</em></p>
 
     <p><strong>VidiParoli</strong> (developed by <strong>Jajoflo Studio</strong>) is an Augmentative and Alternative Communication (AAC) assistive application. Protecting the privacy of our users, children, families, and caregivers is our highest priority.</p>
 
-    <h3>1. Information We Collect & Local Storage</h3>
+    <h3>1. Information We Collect &amp; Local Storage</h3>
     <ul>
-        <li><strong>Pictograms, Categories, and Preferences (Local Storage):</strong> Your custom categories, saved pictograms, usage frequency statistics (predictive bigrams), voice preferences, and administrator PIN code are stored <strong>locally on your device</strong> in a private database.</li>
+        <li><strong>Pictograms, Categories, and Preferences (Local Storage):</strong> In Free mode, your custom categories, saved pictograms, usage frequency statistics (predictive bigrams and category usage counts), voice preferences, and administrator PIN code are stored <strong>strictly locally on your device</strong> in a private database (with Android auto-backup disabled).</li>
         <li><strong>Camera and Selected Photos:</strong> Camera permission (<code>android.permission.CAMERA</code>) is used exclusively in Administrator Mode when a caregiver chooses to create a new pictogram from a photo.</li>
-        <li><strong>Technical Identifier & AI Credit Balance:</strong> To manage your AI pictogram creation credits (the 3 free welcome credits and packs purchased via Google Play), the app uses an anonymous authentication identifier via <strong>Google Firebase Authentication</strong> and stores only your credit balance and associated transaction history in <strong>Cloud Firestore</strong>.</li>
+        <li><strong>Technical Identifier &amp; AI Credit Balance:</strong> To manage your AI pictogram creation credits (the 3 free welcome credits, optional packs, and VidiParoli Pro monthly credits), the app uses <strong>Google Firebase Authentication</strong> (anonymous by default, or optional Google/Email sign-in for Pro cloud backup) and stores your credit balance, Pro subscription status, and associated transaction history in <strong>Cloud Firestore</strong>.</li>
     </ul>
 
     <h3>2. Ephemeral AI Photo Processing</h3>
     <ul>
-        <li>When you use the "AI Cartoon Pictogram from Photo" feature in Administrator Mode, the captured or selected photo is transmitted securely over HTTPS via our cloud functions to the <strong>Google Gemini API</strong> to isolate the main subject and generate a flat-vector pictogram illustration.</li>
-        <li><strong>No Permanent Server Storage of Photos:</strong> We never retain, store, or archive your photos or generated images on our servers. The photo is processed transiently in memory during generation (a few seconds) and immediately discarded. The resulting pictogram icon is saved solely on your phone's local storage.</li>
-        <li>If you choose the "Real Photo (Free)" option, the image is cropped and saved locally on your device without being sent for AI image generation.</li>
+        <li>When you use the "AI Pictogram (1 credit)" feature in Administrator Mode, the captured or selected photo is transmitted securely over HTTPS via our cloud functions to the <strong>Google Gemini API</strong> to isolate the main subject and generate a flat-vector pictogram illustration.</li>
+        <li><strong>No AI Training or Retention of Source Photos:</strong> Source photos sent for AI drawing generation are processed transiently in memory (with <code>store: false</code>) and immediately discarded after generating the icon.</li>
+        <li>If you choose the "Real Photo (Free)" option, the image is cropped and saved strictly locally on your device with zero AI or cloud transmission.</li>
     </ul>
 
-    <h3>3. In-App Purchases & Security</h3>
+    <h3>3. Optional VidiParoli Pro Cloud Backup &amp; Spoken Sentence Log</h3>
     <ul>
-        <li><strong>Google Play Billing:</strong> All purchases of pictogram credit packs (10, 20, or 30 AI pictograms) are processed directly and exclusively by <strong>Google Play</strong>. Jajoflo Studio never has access to your credit card or banking details.</li>
+        <li><strong>Opt-In Only:</strong> Cloud backup and multi-device sync are 100% optional, disabled by default, and available only to active <strong>VidiParoli Pro</strong> subscribers who explicitly sign in with a Google or Email account.</li>
+        <li><strong>Synced Data:</strong> When enabled, your app settings, categories, pictograms, custom pictogram image files (stored privately in <strong>Firebase Storage</strong>), and spoken sentence history log are stored encrypted in transit and at rest under your private account (<code>users/{uid}</code>), accessible exclusively to your authenticated account.</li>
+        <li><strong>Spoken Sentence Log:</strong> Spoken sentences are recorded <strong>only while VidiParoli Pro is active</strong> so parents and speech-language pathologists can review communication progress. You can clear the entire log locally and in the cloud in one tap from Admin Settings.</li>
+    </ul>
+
+    <h3>4. In-App Purchases &amp; Security</h3>
+    <ul>
+        <li><strong>Google Play Billing:</strong> All purchases of pictogram credit packs (10, 20, or 30 AI pictograms) and the optional VidiParoli Pro subscription are processed directly and exclusively by <strong>Google Play</strong>. Jajoflo Studio never has access to your credit card or banking details.</li>
         <li><strong>Google Play Integrity / Firebase App Check:</strong> We use the Play Integrity API to verify that requests originate from an authentic installation of VidiParoli and to protect the service against automated abuse.</li>
     </ul>
 
-    <h3>4. No Advertising & No Data Selling</h3>
+    <h3>5. No Advertising &amp; No Data Selling</h3>
     <ul>
         <li><strong>Zero Third-Party Ads:</strong> VidiParoli contains no advertising banners and no third-party advertising trackers.</li>
         <li><strong>No Selling of Personal Data:</strong> We never sell, rent, or trade your data with data brokers or advertising networks.</li>
     </ul>
 
-    <h3>5. Data Deletion</h3>
+    <h3>6. Data Deletion</h3>
     <ul>
-        <li>You may delete custom pictograms and categories at any time directly within the App's Edition Mode, or remove all local data by uninstalling the App.</li>
-        <li>To request deletion of anonymous credit metadata stored in Firebase, please contact us at <a href="mailto:jajoflodev@gmail.com">jajoflodev@gmail.com</a>.</li>
+        <li>You may delete custom pictograms, categories, or the spoken sentence log directly inside the App at any time, or remove all local data by uninstalling the App.</li>
+        <li>To request complete deletion of your Firebase account, cloud backup files, and credit metadata, contact us at <a href="mailto:jajoflodev@gmail.com">jajoflodev@gmail.com</a>.</li>
     </ul>
 
-    <h3>6. Contact Us</h3>
+    <h3>7. Contact Us</h3>
     <p>If you have any questions about this Privacy Policy, please contact us at: <a href="mailto:jajoflodev@gmail.com">jajoflodev@gmail.com</a>.</p>
 
     <div class="footer">
