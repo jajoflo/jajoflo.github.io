@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Meta Descriptions and SEO -->
+    <meta name="description"
+        content="Autoskopo : valise de diagnostic auto OBD2 gratuite avec Mécanicien IA (ELM327 & Vgate iCar Pro Bluetooth/BLE). Effacement voyant moteur, TPMS Direct & ABS Indirect 30s, santé batterie VÉ/Hybride (SOH, delta cellules mV), BMS 12V, huile, FAP/DPF et odomètre ECU réel.">
+    <meta name="keywords"
+        content="Autoskopo, scanner OBD2 Android, valise diagnostic auto IA, ELM327 Bluetooth BLE, Vgate iCar Pro, effacer voyant moteur, TPMS Android, TPMS indirect ABS, santé batterie VÉ SOH, batterie hybride occasion, delta cellules mV, BMS 12V, FAP DPF, odomètre ECU">
+    <meta name="author" content="Jajoflo Studio">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://jajoflo.github.io/autoskopo-fr.html">
+    <link rel="alternate" hreflang="fr" href="https://jajoflo.github.io/autoskopo-fr.html">
+    <link rel="alternate" hreflang="en" href="https://jajoflo.github.io/autoskopo-en.html">
+    <link rel="alternate" hreflang="x-default" href="https://jajoflo.github.io/autoskopo-en.html">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://jajoflo.github.io/autoskopo-fr.html">
+    <meta property="og:title" content="Autoskopo — Valise OBD2 IA, TPMS &amp; Santé Batterie VÉ (Android)">
+    <meta property="og:description"
+        content="Transformez votre adaptateur Bluetooth ELM327 / Vgate iCar Pro en Mécanicien IA, moniteur TPMS Direct & Indirect ABS (verdict 30 s), testeur SOH batterie VÉ/Hybride et tableau d'entretien BMS 12V/huile/FAP — sans abonnement.">
+    <meta property="og:image" content="https://jajoflo.github.io/assets/autoskopo/feature-graphic.png">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:site_name" content="Jajoflo Studio">
+    <meta property="article:modified_time" content="2026-12-18">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://jajoflo.github.io/autoskopo-fr.html">
+    <meta name="twitter:title" content="Autoskopo — Scanner OBD2 IA, TPMS &amp; Batterie VÉ SOH pour Android">
+    <meta name="twitter:description"
+        content="Application de diagnostic auto OBD2 gratuite avec Mécanicien IA Gemini, diagnostic TPMS 30 s, santé batterie HV VÉ/Hybride et moniteurs d'entretien en lecture seule.">
+    <meta name="twitter:image" content="https://jajoflo.github.io/assets/autoskopo/feature-graphic.png">
+
+    <!-- Android App Links -->
+    <meta property="al:android:url" content="https://play.google.com/store/apps/details?id=com.autoskopo">
+    <meta property="al:android:app_name" content="Autoskopo">
+    <meta property="al:android:package" content="com.autoskopo">
+
+    <title>Autoskopo — Valise OBD2 IA, TPMS &amp; Santé Batterie VÉ (Android)</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="clearsight.css">
+    <link rel="stylesheet" href="vidiparoli.css">
+
+    <!-- Structured Data: SoftwareApplication -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Autoskopo",
+      "alternateName": "Autoskopo: Scanner OBD2 & IA",
+      "operatingSystem": "Android 8.0+",
+      "applicationCategory": "UtilitiesApplication",
+      "softwareVersion": "1.0.33",
+      "datePublished": "2026-03-29",
+      "dateModified": "2026-12-18",
+      "inLanguage": ["fr", "en", "es", "de", "pt-BR", "pl"],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "CAD",
+        "description": "Application de diagnostic auto OBD2 gratuite sans abonnement mensuel. Le scan OBD2, l'odomètre ECU et le TPMS intelligent sont inclus ; les rapports IA, l'effacement des codes et les modules Pro VÉ/Entretien sont financés par de courtes publicités."
+      },
+      "description": "Valise de diagnostic auto OBD2 gratuite sur Android avec Mécanicien IA Gemini, effacement gratuit du voyant moteur, TPMS intelligent Direct et ABS Indirect avec verdict sur 30 secondes, santé de batterie haute tension VÉ/Hybride (SOH %, delta cellules mV, kW), moniteurs d'entretien en lecture seule (BMS 12V, huile, FAP/DPF, freins/EPB) et odomètre ECU réel.",
+      "featureList": [
+        "Scan automatique à la connexion : codes défaut enregistrés/en attente/permanents, capteurs en direct, freeze frame, décodage VIN et odomètre ECU réel",
+        "Maître Mécanicien IA propulsé par Google Gemini : diagnostic clair en français, niveau d'urgence, causes probables, vérifications étape par étape et export HTML/DOC/Markdown",
+        "Effacement gratuit du voyant moteur (Check Engine) sans abonnement",
+        "TPMS intelligent : détecte automatiquement les capteurs PSI directs ou les 4 vitesses ABS indirectes sur 15+ marques avec verdict pneus sur 30 secondes",
+        "Santé Batterie Haute Tension VÉ & Hybride (Pro) : SOH %, SOC %, tension min/max et delta cellules en mV, températures du pack (°C) et puissance en direct (kW)",
+        "Moniteurs d'Entretien & Service (Pro — lecture seule) : BMS 12V (SOC, Ah, résistance mΩ), huile moteur & usure thermique, FAP/DPF diesel et télémétrie freins/EPB",
+        "Double compatibilité Bluetooth Classique (SPP) et BLE pour ELM327 et Vgate iCar Pro",
+        "Mode Test intégré et interface + rapports IA en 6 langues (FR, EN, ES, DE, PT, PL)"
+      ],
+      "image": "https://jajoflo.github.io/assets/autoskopo/feature-graphic.png",
+      "screenshot": [
+        "https://jajoflo.github.io/assets/autoskopo/screen-dashboard.png",
+        "https://jajoflo.github.io/assets/autoskopo/screen-ai-report.png",
+        "https://jajoflo.github.io/assets/autoskopo/screen-ev-battery.png",
+        "https://jajoflo.github.io/assets/autoskopo/screen-service.png"
+      ],
+      "url": "https://jajoflo.github.io/autoskopo-fr.html",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.autoskopo",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.autoskopo",
+      "author": {
+        "@type": "Organization",
+        "name": "Jajoflo Studio",
+        "url": "https://jajoflo.github.io/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Jajoflo Studio",
+        "url": "https://jajoflo.github.io/"
+      }
+    }
+    </script>
+
+    <!-- Structured Data: BreadcrumbList -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Jajoflo Studio", "item": "https://jajoflo.github.io/fr.html" },
+        { "@type": "ListItem", "position": 2, "name": "Autoskopo", "item": "https://jajoflo.github.io/autoskopo-fr.html" }
+      ]
+    }
+    </script>
+
+    <!-- Structured Data: FAQPage -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quels adaptateurs Bluetooth OBD2 fonctionnent avec Autoskopo ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Autoskopo prend en charge Bluetooth Classique (SPP) et Bluetooth Low Energy (BLE), incluant les adaptateurs ELM327 v1.5/v2.x et Vgate iCar Pro BLE/Bluetooth."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Autoskopo est-elle vraiment gratuite sans abonnement mensuel ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Aucun abonnement mensuel ni frais cachés. La lecture OBD2, le décodage VIN, l'odomètre ECU et le TPMS intelligent sont inclus gratuitement ; les rapports IA, l'effacement des codes et l'accès de session aux outils Pro sont financés par de courtes publicités."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment fonctionne le diagnostic TPMS indirect sur 30 secondes ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sur les véhicules sans capteurs de pression dans les valves (ex. VW/Audi MQB, Honda, Renault), Autoskopo lit en direct les 4 vitesses de roues ABS. En roulant de façon stable pendant 30 secondes, l'application détecte l'écart de rayon de roulement causé par un pneu dégonflé et identifie la roue concernée."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Puis-je vérifier la batterie haute tension (SOH) d'un VÉ ou hybride d'occasion ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Le module Santé Batterie VÉ & Hybride lit l'état de santé (SOH %), le niveau de charge (SOC %), l'écart de tension entre cellules (delta en mV), les températures du pack et la puissance en direct (kW) via PID 015B et les profils BMS dédiés (Hyundai/Kia/Genesis, Chevrolet Bolt/GM, Nissan Leaf, Toyota/Lexus Hybride, Ford VÉ/Hybride)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Les moniteurs d'entretien sont-ils sécuritaires pour mon véhicule ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Tous les moniteurs d'entretien de Phase 1 (BMS 12V, huile moteur, FAP/DPF diesel et freins/EPB) utilisent exclusivement des requêtes de lecture seule OBD-II et UDS, sans aucun risque de modifier le codage des calculateurs."
+          }
+        }
+      ]
+    }
+    </script>
+</head>
+
+<body class="vp-page">
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="fr.html" class="logo">Jajoflo Studio</a>
+            <ul class="nav-links">
+                <li><a href="fr.html#apps">Nos Apps</a></li>
+                <li><a href="#features">Fonctions</a></li>
+                <li><a href="#pro-tools">Outils Pro</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="autoskopo-en.html">English</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-vp">
+        <div class="container hero-vp-grid">
+            <div>
+                <span class="vp-eyebrow">🚗 Valise OBD2 + IA • TPMS • Batterie VÉ</span>
+                <h1>Votre Maître Mécanicien IA.<br>Dans votre poche, sans abonnement.</h1>
+                <p class="lead">
+                    <strong>Autoskopo</strong> se connecte à votre adaptateur Bluetooth ELM327 ou Vgate iCar Pro pour offrir un <strong>diagnostic OBD2 propulsé par l'IA</strong>, un <strong>TPMS intelligent Direct &amp; ABS Indirect</strong>, la <strong>santé batterie VÉ/Hybride (SOH)</strong> et des <strong>moniteurs d'entretien en lecture seule</strong> — sans abonnement mensuel.
+                </p>
+
+                <div class="vp-pills">
+                    <span class="vp-pill">🤖 Mécanicien IA Gemini</span>
+                    <span class="vp-pill">🛞 TPMS intelligent + verdict 30 s</span>
+                    <span class="vp-pill">⚡ Batterie VÉ SOH &amp; delta mV</span>
+                    <span class="vp-pill">🛠️ BMS 12V • Huile • FAP • Freins</span>
+                </div>
+
+                <div class="hero-cta-row">
+                    <a href="https://play.google.com/store/apps/details?id=com.autoskopo" target="_blank" rel="noopener" class="btn-vp">
+                        Télécharger gratuitement sur Google Play &rarr;
+                    </a>
+                    <a href="#screenshots" class="btn-vp-outline">
+                        Voir les écrans
+                    </a>
+                </div>
+                <p class="hero-subnote">
+                    Bluetooth Classique &amp; BLE • ELM327 &amp; Vgate iCar Pro • Mode Test intégré • 6 langues (FR, EN, ES, DE, PT, PL).
+                </p>
+            </div>
+
+            <!-- Live Telemetry Preview Card -->
+            <div class="vp-preview-card" aria-label="Aperçu Autoskopo Diagnostic OBD2">
+                <div class="vp-preview-header">
+                    <div class="vp-preview-brand">
+                        <img src="autoskopo-logo.png" alt="Icône officielle de l'application OBD2 Autoskopo">
+                        <div>
+                            <strong>Autoskopo Diagnostic</strong>
+                            <span>OBD-II • UDS • ELM327 &amp; Vgate BLE</span>
+                        </div>
+                    </div>
+                    <span class="vp-offline-badge">Sans abonnement</span>
+                </div>
+
+                <img src="assets/autoskopo/feature-graphic.png"
+                     alt="Bannière Autoskopo diagnostic OBD2 IA, TPMS et batterie VÉ"
+                     style="width:100%; border-radius:14px; margin-bottom:14px; border:1px solid rgba(56,189,248,0.28);">
+
+                <div class="vp-mini-stats">
+                    <div class="vp-stat-box">
+                        <strong>15+</strong>
+                        <span>Marques ABS TPMS</span>
+                    </div>
+                    <div class="vp-stat-box">
+                        <strong>SOH / mV</strong>
+                        <span>Équilibrage VÉ</span>
+                    </div>
+                    <div class="vp-stat-box">
+                        <strong>6 langues</strong>
+                        <span>App &amp; rapports IA</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Screenshots Showcase -->
+    <section id="screenshots" class="section-padding bg-darker">
+        <div class="container">
+            <h2 class="section-title">Du voyant moteur à l'équilibrage des cellules VÉ — tout au même endroit</h2>
+            <p class="section-lead" style="text-align: center; max-width: 760px; margin: 0 auto;">
+                Branchez votre adaptateur et laissez Autoskopo scanner automatiquement codes défaut, capteurs moteur, VIN et kilométrage ECU réel — puis explorez le TPMS, la batterie VÉ et les moniteurs d'entretien.
+            </p>
+
+            <div class="vp-screenshots-grid">
+                <div class="vp-shot-card">
+                    <img src="assets/autoskopo/screen-dashboard.png" alt="Tableau de bord OBD2 Autoskopo avec infos véhicule, odomètre, codes défaut et Outils Pro" loading="lazy">
+                    <h3>Scan auto &amp; Odomètre ECU</h3>
+                    <p>Lit automatiquement les codes défaut, capteurs en direct, tension 12V, VIN et odomètre réel dès la connexion.</p>
+                </div>
+                <div class="vp-shot-card">
+                    <img src="assets/autoskopo/screen-ai-report.png" alt="Rapport de diagnostic Mécanicien IA Gemini avec export HTML DOC Markdown" loading="lazy">
+                    <h3>Mécanicien IA Gemini</h3>
+                    <p>Causes probables expliquées clairement en français, niveau d'urgence, étapes d'inspection et export HTML/DOC/MD.</p>
+                </div>
+                <div class="vp-shot-card">
+                    <img src="assets/autoskopo/screen-tpms.png" alt="TPMS intelligent Autoskopo pression PSI directe et vitesses 4 roues ABS indirectes" loading="lazy">
+                    <h3>TPMS Direct &amp; Indirect ABS</h3>
+                    <p>Active automatiquement les capteurs PSI directs ou les 4 vitesses ABS avec diagnostic pneus sur 30 secondes.</p>
+                </div>
+                <div class="vp-shot-card">
+                    <img src="assets/autoskopo/screen-ev-battery.png" alt="Santé batterie haute tension VÉ et hybride SOH pourcentage et delta cellules en mV" loading="lazy">
+                    <h3>Batterie HV VÉ &amp; Hybride</h3>
+                    <p>Évaluez le SOH %, l'écart de tension entre cellules (mV), les températures du pack et la puissance en direct (kW).</p>
+                </div>
+                <div class="vp-shot-card">
+                    <img src="assets/autoskopo/screen-service.png" alt="Moniteurs d'entretien lecture seule BMS 12V, huile moteur, FAP DPF et freins" loading="lazy">
+                    <h3>Moniteurs d'entretien Pro</h3>
+                    <p>Suivi sécuritaire en lecture seule du BMS 12V (SOC, Ah, mΩ), usure d'huile, FAP/DPF diesel et températures de freins.</p>
+                </div>
+                <div class="vp-shot-card">
+                    <img src="assets/autoskopo/screen-pro-hub.png" alt="Hub Pro Tools Autoskopo regroupant TPMS, Batterie VÉ et Entretien" loading="lazy">
+                    <h3>Hub Pro Tools</h3>
+                    <p>Accédez au TPMS, à la batterie VÉ et aux moniteurs d'entretien depuis un écran dédié avec Mode Test intégré.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">Tout pour comprendre et entretenir votre véhicule</h2>
+            <div class="features-grid">
+
+                <div class="feature-glass-card">
+                    <div class="feature-icon">🤖</div>
+                    <h3>Analyse par Maître Mécanicien IA</h3>
+                    <p>Croise vos codes défaut (enregistrés, en attente, permanents), capteurs en direct et données figées (freeze frame) pour livrer un bilan complet exportable en HTML, Word DOC ou Markdown.</p>
+                </div>
+
+                <div class="feature-glass-card">
+                    <div class="feature-icon">🔧</div>
+                    <h3>Effacement gratuit du voyant moteur</h3>
+                    <p>Lisez et réinitialisez le voyant Check Engine OBD-II / EOBD après réparation, sans aucun abonnement mensuel.</p>
+                </div>
+
+                <div class="feature-glass-card">
+                    <div class="feature-icon">🛞</div>
+                    <h3>TPMS intelligent + verdict 30 secondes</h3>
+                    <p>Sélectionne automatiquement les capteurs PSI directs ou les vitesses ABS des 4 roues (15+ marques) pour détecter et localiser un pneu sous-gonflé.</p>
+                </div>
+
+                <div class="feature-glass-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Santé batterie VÉ &amp; Hybride (Pro)</h3>
+                    <p>Indispensable pour propriétaires de VÉ et acheteurs d'occasion : SOH %, SOC %, équilibrage des cellules (delta en mV), températures et puissance de charge (kW).</p>
+                </div>
+
+                <div class="feature-glass-card">
+                    <div class="feature-icon">🛠️</div>
+                    <h3>Moniteurs d'entretien &amp; service (Pro)</h3>
+                    <p>Lecture seule sécuritaire : BMS 12V (SOC, capacité Ah, résistance interne), température et usure thermique de l'huile, FAP/DPF diesel (EGT, pression diff.) et freins/EPB.</p>
+                </div>
+
+                <div class="feature-glass-card">
+                    <div class="feature-icon">📡</div>
+                    <h3>Odomètre ECU réel &amp; Double Bluetooth</h3>
+                    <p>Lit le kilométrage réel ECU (PID 01A6 et DIDs constructeur) avec prise en charge Bluetooth Classique (SPP) et BLE (ELM327, Vgate iCar Pro).</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Who It's For -->
+    <section id="pro-tools" class="section-padding bg-darker">
+        <div class="container">
+            <h2 class="section-title">Conçu pour les conducteurs, bricoleurs et acheteurs d'occasion</h2>
+            <div class="vp-audience-grid">
+                <div class="vp-audience-card">
+                    <div class="feature-icon">🧰</div>
+                    <h3>Mécaniciens amateurs</h3>
+                    <p>Diagnostiquez plus vite grâce aux données freeze frame, capteurs en direct et listes de vérifications IA étape par étape.</p>
+                </div>
+                <div class="vp-audience-card">
+                    <div class="feature-icon">🔍</div>
+                    <h3>Acheteurs de voitures &amp; VÉ d'occasion</h3>
+                    <p>Repérez les codes cachés, vérifiez l'odomètre ECU réel et testez le SOH et l'équilibrage des cellules avant d'acheter.</p>
+                </div>
+                <div class="vp-audience-card">
+                    <div class="feature-icon">🚙</div>
+                    <h3>Conducteurs au quotidien</h3>
+                    <p>Comprenez exactement ce que signifie votre voyant moteur avant d'aller au garage, et surveillez vos pneus sur 30 secondes.</p>
+                </div>
+                <div class="vp-audience-card">
+                    <div class="feature-icon">🔋</div>
+                    <h3>Propriétaires de VÉ &amp; Hybrides</h3>
+                    <p>Suivez l'usure du pack, l'écart entre cellules (mV) et la puissance de charge sur Hyundai/Kia, Bolt, Leaf, Toyota et Ford.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">Questions fréquentes</h2>
+            <div class="vp-faq-list">
+                <details class="vp-faq-item" open>
+                    <summary>Quels adaptateurs Bluetooth OBD2 fonctionnent avec Autoskopo ?</summary>
+                    <p>Autoskopo fonctionne avec les adaptateurs Bluetooth Classique (SPP) et Bluetooth Low Energy (BLE), notamment les ELM327 v1.5/v2.x et les Vgate iCar Pro BLE/Bluetooth.</p>
+                </details>
+                <details class="vp-faq-item">
+                    <summary>Autoskopo est-elle vraiment gratuite sans abonnement mensuel ?</summary>
+                    <p>Oui. Aucun abonnement mensuel ni frais cachés. Le scan OBD2, le décodage VIN, l'odomètre ECU et le TPMS intelligent sont gratuits ; l'analyse IA, l'effacement des codes et l'accès de session aux outils Pro sont soutenus par de courtes publicités.</p>
+                </details>
+                <details class="vp-faq-item">
+                    <summary>Comment fonctionne le TPMS indirect ABS sans capteurs dans les valves ?</summary>
+                    <p>Un pneu sous-gonflé a un rayon de roulement légèrement plus petit et tourne donc plus vite. Autoskopo lit les 4 vitesses ABS via UDS et analyse un segment de conduite stable de 30 secondes pour indiquer le pneu concerné.</p>
+                </details>
+                <details class="vp-faq-item">
+                    <summary>Quels véhicules électriques et hybrides sont supportés pour le SOH ?</summary>
+                    <p>Autoskopo prend en charge le PID standard 015B ainsi que les profils BMS dédiés Hyundai / Kia / Genesis, Chevrolet Bolt / GM, Nissan Leaf, Toyota / Lexus Hybride et Ford VÉ / Hybride — avec envoi de log en un clic pour enrichir continuellement les modèles supportés.</p>
+                </details>
+                <details class="vp-faq-item">
+                    <summary>Puis-je essayer Autoskopo avant d'acheter un adaptateur OBD2 ?</summary>
+                    <p>Oui ! Activez le <strong>Mode Test</strong> dès l'écran d'accueil pour explorer le diagnostic complet, le TPMS, la santé batterie VÉ et les moniteurs d'entretien avec des données simulées réalistes.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="section-padding bg-darker">
+        <div class="container footer-content" style="text-align: center;">
+            <h2>Prêt à diagnostiquer plus intelligemment ?</h2>
+            <p style="margin: 12px 0 22px; color: #cbd5e1;">Téléchargez Autoskopo gratuitement sur Google Play et essayez le Mode Test dès maintenant.</p>
+            <a href="https://play.google.com/store/apps/details?id=com.autoskopo" target="_blank" rel="noopener" class="btn-vp">
+                Télécharger Autoskopo sur Google Play &rarr;
+            </a>
+            <div class="legal-links" style="margin-top: 28px; justify-content: center;">
+                <a href="fr.html">Jajoflo Studio</a>
+                <a href="autoskopo-en.html">English version</a>
+                <a href="autoskopo-privacy-en.html">Politique de confidentialité</a>
+                <a href="autoskopo-terms-en.html">Conditions d'utilisation</a>
+                <a href="mailto:jajoflosoft@gmail.com">Support</a>
+            </div>
+            <p class="copyright" style="margin-top: 16px;">&copy; 2026 Jajoflo Studio. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
